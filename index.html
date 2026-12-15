@@ -258,14 +258,18 @@ function liveVot(x){const c=EST[x.k]?.cam;return !!(c&&c.r&&c.r!=='Sin votar')}
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 const b64e=s=>{const b=new TextEncoder().encode(s);let o='';b.forEach(c=>o+=String.fromCharCode(c));return btoa(o)};
 function hdr(){const h={'Accept':'application/vnd.github+json'};if(TOK&&EDIT)h.Authorization='Bearer '+TOK;return h}
+let LAST='';
 async function load(force){
+  if(!EDIT){const r=await fetch('estado.json?t='+Date.now(),{cache:'no-store'});
+    if(r.status===404){if(LAST==='')return false;EST={};LAST='';return true}
+    if(!r.ok)throw new Error('código '+r.status);const t=await r.text();if(t===LAST&&!force)return false;LAST=t;EST=JSON.parse(t||'{}');return true}
   const h=hdr();if(ETAG&&!force)h['If-None-Match']=ETAG;
   const r=await fetch(API+'?ref=main',{headers:h,cache:'no-store'});
   if(r.status===304)return false;
   if(r.status===404){EST={};SHA=null;return true}
   if(r.status===403||r.status===429)throw new Error('GitHub limitó las consultas; reintentando en unos minutos');
   if(!r.ok)throw new Error('no se pudo leer el estado, código '+r.status);
-  ETAG=r.headers.get('ETag');const j=await r.json();SHA=j.sha;EST=JSON.parse(b64d(j.content)||'{}');return true;
+  ETAG=r.headers.get('ETag');const j=await r.json();SHA=j.sha;const t=b64d(j.content);LAST=t;EST=JSON.parse(t||'{}');return true;
 }
 function hora(){return new Date().toLocaleTimeString('es-CO',{hour:'2-digit',minute:'2-digit'})}
 function stat(t){const v=D.filter(liveVot).length;lvst.textContent=(t||'Plenaria sincronizada a las '+hora())+' · '+v+(v===1?' artículo votado':' artículos votados')+' en Cámara'+(EDIT?' · modo edición activo':'')}
