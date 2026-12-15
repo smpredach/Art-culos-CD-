@@ -46,5 +46,58 @@
    "f": ""
   },
   "nota": ""
+ },
+ "n31": {
+  "props": [
+   {
+    "a": "HR Hilda Gutiérrez",
+    "c": "Cámara",
+    "hg": true,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "id": "hg-p31",
+    "t": "Modificativa",
+    "ti": "Exceptuar a la Fuerza Pública del aumento de la cotización en salud",
+    "x": "El artículo 31 sube desde 2027 la cotización en salud de los regímenes especiales y de excepción, con 1,5 puntos entre 2 y 3 SMLMV y 2,5 puntos por encima de 3 SMLMV. La proposición exceptúa a la Fuerza Pública de ese aumento, con fundamento en el artículo 279 de la Ley 100 de 1993."
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n73": {
+  "props": [
+   {
+    "a": "HR Hilda Gutiérrez",
+    "c": "Cámara",
+    "hg": true,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "id": "hg-iva-rest",
+    "t": "Artículo nuevo",
+    "ti": "Artículo nuevo 468-4 del Estatuto Tributario: IVA del 12 % a restaurantes y bares",
+    "x": "Grava con IVA del 12 % a restaurantes, cafeterías, panaderías, bares, discotecas y clubes, en reemplazo del impuesto nacional al consumo que regula este artículo. Permite descontar el IVA pagado en las compras, deja la propina por fuera de la base y fija una transición hasta el 1 de julio de 2027.",
+    "co": "Cristian M. Garcés Aljure, senador; Arledy A., Centro Democrático; Miguel Ángel Pinto R.; Esteban Quintero C.; Julia Corre…; …Hidalgo Montoya, Centro Democrático; Melissa Orrego; y otras seis firmas no legibles"
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n96": {
+  "props": [
+   {
+    "a": "HR Hilda Gutiérrez",
+    "c": "Cámara",
+    "hg": true,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "id": "hg-p96",
+    "t": "Aditiva",
+    "ti": "Parágrafo nuevo: excedentes del FONPET para hospitales en los municipios afectados por el sismo",
+    "x": "Agrega un parágrafo para que las entidades territoriales afectadas por el sismo del 10 de agosto de 2026 puedan usar en 2027 los excedentes del sector salud del FONPET en infraestructura hospitalaria pública. Exige que la afectación esté acreditada por el Sistema Nacional de Gestión del Riesgo y el concepto de viabilidad de MinSalud.",
+    "co": "Arledy A., Centro Democrático; Miguel A. Pinto R.; y otras tres firmas no legibles"
+   }
+  ],
+  "cam": null,
+  "sen": null
  }
 }
