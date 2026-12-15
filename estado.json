@@ -71,7 +71,8 @@
     "id": "hg-p31",
     "t": "Modificativa",
     "ti": "Exceptuar a la Fuerza Pública del aumento de la cotización en salud",
-    "x": "El artículo 31 sube desde 2027 la cotización en salud de los regímenes especiales y de excepción, con 1,5 puntos entre 2 y 3 SMLMV y 2,5 puntos por encima de 3 SMLMV. La proposición exceptúa a la Fuerza Pública de ese aumento, con fundamento en el artículo 279 de la Ley 100 de 1993."
+    "x": "Agrega al inciso sobre regímenes especiales y de excepción del artículo 204 de la Ley 100 de 1993 una frase para que el aumento de la cotización a cargo de los trabajadores, de 1,5 puntos entre 2 y 3 SMLMV y de 2,5 puntos por encima de 3 SMLMV desde 2027, no se aplique a los miembros de la Fuerza Pública, que siguen con las normas de su régimen de excepción. Se apoya en el artículo 279 de la Ley 100 de 1993, que los excluye del sistema general, y en que el mismo proyecto ya protege a la Fuerza Pública en los artículos 7 y 16. Lo demás del artículo queda como en la ponencia.",
+    "tx": "PROPOSICIÓN\n\nModifíquese el artículo 31 del texto propuesto para segundo debate al Proyecto de Ley No. 477 de 2026 Cámara – 328 de 2026 Senado, «por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones», el cual quedará así:\n\nArtículo 31. Modifíquese el inciso 1 y el parágrafo 4 del artículo 204 de la Ley 100 de 1993, los cuales quedarán así:\n\n[Encabezado y tabla de la cotización a cargo del empleado sin modificaciones.]\n\nUno punto cinco (1,5%) de total de la cotización podrá contribuir a la financiación de los beneficiarios del régimen subsidiado. Las cotizaciones establecidas en salud para los regímenes especiales y de excepción, a cargo del empleador, se mantendrán en el 1,5%. A partir del 1º de enero de 2027, las cotizaciones para salud de los regímenes especiales y de excepción, a cargo de los trabajadores, que será destinado a los beneficiarios del régimen subsidiado, se incrementará en 1,5%, para salarios base de cotización mayores a 2 SMLMV hasta 3 SMLMV, y en 2,5%, para salarios base de cotización mayores a 3 SMLMV. Este incremento no se aplicará a los miembros de la Fuerza Pública, cuya cotización seguirá rigiéndose por las normas vigentes de su régimen de excepción.\n\n[Inciso y tabla de la cotización a cargo de los trabajadores independientes sin modificaciones.]\n\n[Parágrafo 4 sin modificaciones.]\n\nJUSTIFICACIÓN\n\nEl artículo 31 aumenta desde 2027 la cotización a salud a cargo de los trabajadores de los regímenes especiales y de excepción: 1,5 puntos para ingresos de más de 2 y hasta 3 salarios mínimos, y 2,5 puntos por encima de 3 salarios mínimos, con destino al régimen subsidiado.\n\nLos miembros de las Fuerzas Militares y de la Policía Nacional están exceptuados del Sistema General de Seguridad Social en Salud por el artículo 279 de la Ley 100 de 1993 y tienen su propio sistema de salud. El aumento les reduciría el ingreso disponible sin fortalecer la financiación del sistema que los atiende.\n\nEl propio proyecto ya reconoce la situación particular de la Fuerza Pública: no permite ejercer las facultades de reorganización del Estado sobre su planta de personal (artículo 7) y excluye a sus integrantes del recorte del gasto de personal (artículo 16). Esta proposición mantiene esa misma línea.\n\nLa proposición agrega una frase al inciso sobre los regímenes especiales y de excepción para que el incremento no se aplique a los miembros de la Fuerza Pública. Lo demás del artículo queda como viene en la ponencia."
    }
   ],
   "cam": null,
@@ -184,6 +185,101 @@
     "t": "Modificativa",
     "ti": "Impuesto al alojamiento turístico por plataformas, INCAT: tarifa del 8 % y base sin comisión",
     "x": "Modifica el impuesto nacional al consumo sobre el alojamiento turístico intermediado por plataformas digitales. Baja la tarifa del 16 % al 8 %; calcula la base sin la comisión que cobra la plataforma; fija la causación al inicio de la estadía; da una transición de 12 meses desde que la DIAN habilite la consulta electrónica; y deja la responsabilidad solo en el anfitrión cuando el huésped le paga directamente. El diseño de la ponencia recae únicamente en el anfitrión persona natural no responsable de IVA y castiga al anfitrión pequeño, entre ellos las fincas de Girardot, Anapoima, La Mesa y Villeta. El texto íntegro radicado no se ha cargado todavía."
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n32": {
+  "props": [
+   {
+    "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
+    "c": "Ambas",
+    "hg": false,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "co": "Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
+    "id": "cd-elim32",
+    "t": "Supresiva",
+    "ti": "Eliminar el artículo 32: el medio punto de las cajas de compensación para la ADRES",
+    "x": "Pide eliminar el artículo 32, que traslada a la ADRES 0,5 de los 4 puntos del aporte que los empleadores hacen a las cajas de compensación. Sin el artículo, los 4 puntos siguen financiando el subsidio familiar y los servicios de las cajas. La justificación sostiene que la sostenibilidad fiscal del sistema de salud no basta para reducir garantías sociales de los trabajadores y sus familias, con apoyo en el artículo 334 de la Constitución y en la prohibición de regresividad.",
+    "tx": "PROPOSICIÓN ELIMINATIVA\n\nElimínese el artículo 32 del texto aprobado en primer debate del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n33": {
+  "props": [
+   {
+    "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
+    "c": "Ambas",
+    "hg": false,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "co": "Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
+    "id": "cd-mod33",
+    "t": "Modificativa",
+    "ti": "FOSFEC: hasta el 100 % de los recursos, por 10 años, para sanear pasivos en salud de las cajas",
+    "x": "Reescribe el artículo 33. Amplía de 5 a 10 años el plazo y permite a las cajas destinar hasta el 100 % de los recursos del artículo 46 de la Ley 1438 de 2011 que están en el FOSFEC, más los saldos no ejecutados de cada año desde 2027, a tres fines: sanear los pasivos en salud auditados y conciliados de los programas de aseguramiento de las cajas, en operación, liquidación o escindidos; sanear los pasivos de las EPS en las que las cajas son accionistas con sus IPS, programas de salud y gestores farmacéuticos, sin situación de fondos; y cumplir las condiciones financieras y de solvencia de esos programas y EPS. Pasados los 10 años, los recursos vuelven a su destino original del numeral 2 del artículo 6 de la Ley 1636 de 2013, y se mantiene la garantía de los beneficios del mecanismo de protección al cesante.",
+    "tx": "PROPOSICIÓN MODIFICATIVA\n\nMODIFIQUESE El artículo 33 del Proyecto de Ley No. 477 de 2026 Cámara, 328 de 2026 Senado «Por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones», el cual quedará así:\n\nArtículo 33. Modificación transitoria de la destinación de parte de los recursos del Fondo de Solidaridad de Fomento al Empleo y Protección al Cesante. Por el término de diez (10) años contados a partir de la entrada en vigencia de la presente Ley, las Cajas de Compensación Familiar podrán destinar hasta el cien por ciento (100%) de los recursos de que trata el artículo 46 de la Ley 1438 de 2011, incorporados a al Fondo de Solidaridad de Fomento al Empleo y Protección al Cesante - FOSFEC en virtud del numeral 2 del artículo 6° de la Ley 1636 de 2013, así como los saldos no ejecutados y no comprometidos al cierre de cada uno de los años calendario a partir de la vigencia 2027, con destino al:\n\n1.Saneamiento de los pasivos en salud que se encuentren debidamente auditados, conciliados y reconocidos, que tengan los programas de las Cajas en el aseguramiento en salud que se encuentren en operación, liquidación o que hayan sido escindidas.\n\n2.Saneamiento de los pasivos en salud que se encuentren debidamente auditados, conciliados y reconocidos por parte de las EPS de las cuales las Cajas sean accionistas, y que tengan con los programas de prestación de servicios de salud o con las IPS de las cuales las Cajas sean accionistas o con los gestores farmacéuticos de las Cajas. En las EPS de las cuales las Cajas sean accionistas serán registrados sin situación de fondos.\n\n3.Cumplimiento de las condiciones financieras y de solvencia aplicables a los programas de aseguramiento en salud de las Cajas o de las Entidades Promotoras de Salud (EPS) en las cuales las Cajas tengan participación accionaria.\n\nEl Ministerio de Salud y Protección Social reglamentará la materia.\n\nParágrafo 1. Una vez cumplido el término de diez (10) años, los recursos de que trata el presente artículo volverán a tener la destinación contemplada en el numeral 2 del artículo 6 de la Ley 1636 de 2013 o las normas que las modifiquen o sustituyan.\n\nParágrafo 2. Lo dispuesto en el presente artículo, se aplicará sin perjuicio de la garantía de los beneficios del mecanismo de protección al cesante y para ello, durante el término previsto en la presente ley, las Cajas de Compensación Familiar distribuirán el total de los recursos del Fondo de Solidaridad de Fomento al Empleo y Protección al Cesante -FOSFEC de acuerdo con sus necesidades de ejecución, sin sujeción a los porcentajes de apropiación establecidos en el Artículo 23 de la Ley 1636 de 2013 y sus normas reglamentarias.\n\nCordialmente,\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n34": {
+  "props": [
+   {
+    "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
+    "c": "Ambas",
+    "hg": false,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "co": "Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
+    "id": "cd-mod34",
+    "t": "Modificativa",
+    "ti": "Excedentes del FOSFEC a diciembre de 2026: para sanear pasivos en salud de las cajas y sus EPS",
+    "x": "Reescribe el artículo 34. Los excedentes del FOSFEC disponibles a 31 de diciembre de 2026, una vez atendidas sus obligaciones legales, se destinan a los mismos tres fines de la proposición al artículo 33: sanear los pasivos en salud de los programas de las cajas, sanear los pasivos de las EPS en las que las cajas son accionistas con sus IPS, programas y gestores farmacéuticos, y cumplir las condiciones financieras y de solvencia. Así, esos excedentes se quedan en la red de salud de las cajas en lugar de ir al aseguramiento en general, como dice la ponencia.",
+    "tx": "PROPOSICIÓN MODIFICATIVA\n\nMODIFIQUESE El artículo 34 del Proyecto de Ley No. 477 de 2026 Cámara, 328 de 2026 Senado «Por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones», el cual quedará así:\n\nArtículo 34. Destinación de los excedentes del Fomento al Empleo y Protección al Cesante (FOSFEC) al aseguramiento en salud. Los excedentes del Fondo de Solidaridad de Fomento al Empleo y Protección al Cesante (FOSFEC), que con corte al 31 de diciembre de 2026 se encuentren efectivamente disponibles una vez se hayan atendido y garantizado las obligaciones legales a cargo del FOSFEC con corte a dicha vigencia, se destinarán al:\n\n1.Saneamiento de los pasivos en salud que se encuentren debidamente auditados, conciliados y reconocidos, que tengan los programas de las Cajas en el aseguramiento en salud que se encuentren en operación, liquidación o que hayan sido escindidas.\n\n2.Saneamiento de los pasivos en salud que se encuentren debidamente auditados, conciliados y reconocidos por parte de las EPS de las cuales las Cajas sean accionistas, y que tengan con los programas de prestación de servicios de salud o con las IPS de las cuales las Cajas sean accionistas o con los gestores farmacéuticos de las Cajas. En las EPS de las cuales las Cajas sean accionistas serán registrados sin situación de fondos.\n\n3.Cumplimiento de las condiciones financieras y de solvencia aplicables a los programas de aseguramiento en salud de las Cajas o de las Entidades Promotoras de Salud (EPS) en las cuales las Cajas tengan participación accionaria.\n\nEl Ministerio de Salud y Protección Social reglamentará la materia.\n\nCordialmente,\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n37": {
+  "props": [
+   {
+    "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
+    "c": "Ambas",
+    "hg": false,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "co": "Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
+    "id": "cd-elim37",
+    "t": "Supresiva",
+    "ti": "Eliminar el artículo 37: tope del subsidio familiar en dinero",
+    "x": "Pide eliminar el artículo 37, que limita el subsidio familiar en dinero a quienes ganan hasta 2 SMLMV y hasta 3 SMLMV sumando el ingreso del cónyuge. Sin el artículo, sigue el régimen vigente, que lo reconoce a trabajadores con ingresos de hasta 4 SMLMV. La justificación invoca la prohibición de regresividad en derechos sociales, con las sentencias C-038 de 2004, C-991 de 2004 y C-228 de 2011, y sostiene que reducir la cobertura no es una medida necesaria ni proporcionada.",
+    "tx": "PROPOSICIÓN ELIMINATIVA\n\nElimínese el artículo 37 del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
+   }
+  ],
+  "cam": null,
+  "sen": null
+ },
+ "n39": {
+  "props": [
+   {
+    "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
+    "c": "Ambas",
+    "hg": false,
+    "e": "Radicada",
+    "f": "2026-12-15",
+    "co": "Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
+    "id": "cd-elim39",
+    "t": "Supresiva",
+    "ti": "Eliminar el artículo 39: cómo cubren las cajas lo que financian en salud",
+    "x": "Pide eliminar el artículo 39, que define con qué recursos cubren las cajas de compensación lo que financian en salud. La bancada busca proteger los fondos de destinación específica de las cajas, como los de vivienda y atención a la niñez, para que no se usen en salud, y sostiene que la medida carece de criterios objetivos y de garantías de continuidad de los servicios a los afiliados.",
+    "tx": "PROPOSICIÓN ELIMINATIVA\n\nElimínese el artículo 39 del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
    }
   ],
   "cam": null,
