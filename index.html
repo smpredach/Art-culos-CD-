@@ -131,6 +131,8 @@ footer p{max-width:80ch}
 .pls1.ok{background:light-dark(#e6f4ea,#14301f)}.pls1.neg{background:light-dark(#fde9e7,#3a1715)}.pls1.apl{background:light-dark(#fff6d6,#3a3112)}
 #panal h2.sH{border-color:#00838F;background:light-dark(#e0f4f5,#0f2e31)}
 .ptx{margin-top:6px}.ptx summary{cursor:pointer;font-weight:700;font-size:14px}.ptx div{white-space:pre-wrap;font-size:14px;line-height:1.45;margin-top:6px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.cch.rj{background:#C2185B;color:#fff;border-color:#C2185B}.cch.sa{background:#fff;color:#b3261e;border-color:#b3261e}.cch.ca{background:#fff;color:#1b6e3a;border-color:#1b6e3a}
+#panal h2.sM{border-color:#C2185B;background:light-dark(#fbe7ef,#3a1424)}
 .cch.hg{background:#00838F;color:#fff;border-color:#00838F}
 .cch{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:0 7px;margin-left:4px;background:#e8eff8;color:#12355B;border:1px solid #12355B}
 .cch.s{background:#fdf1e7;color:#7a3a0e;border-color:#7a3a0e}
@@ -176,7 +178,7 @@ footer p{max-width:80ch}
 <footer class="band"><div class="wrap">
 <p><strong>Guía de voto del CD.</strong> En cada ficha es el voto que dio el Centro Democrático en las comisiones conjuntas y sirve de referencia para la plenaria. Si el artículo tuvo votación nominal, es el voto mayoritario de la bancada en esa votación; si se aprobó sin votación nominal, se toma la línea del partido, que votó SÍ en todos los bloques del articulado. Los arts. 76 y 77 son nuevos en la ponencia y no tienen votación previa, de modo que la bancada debe fijar su posición antes de la plenaria. Los frentes y las alertas de cada ficha indican dónde se acordó un cambio con el Gobierno y dónde la bancada sigue pidiendo ajustes.</p>
 <p><strong>Frentes de la bancada.</strong> Recogen las conclusiones que la bancada presentó al Gobierno el 15 de diciembre de 2026, con los puntos acordados y el que está en estudio, y los frentes que la oficina sigue desde el primer debate: parafiscales, licores artesanales, INCAT y la destinación del impuesto al carbono.</p>
-<p><strong>Plenarias de Cámara y Senado.</strong> Cada sección repite sus artículos dos veces: la primera fila es la plenaria de la Cámara y la segunda, la del Senado. Cada hexágono toma el color de lo ocurrido en esa corporación: verde si se aprobó, rojo si se negó, gris si se aplazó o retiró, turquesa si tiene una proposición pendiente firmada por la jefe y amarillo si tiene otra proposición registrada; en azul o naranja queda la guía de voto mientras no se vote. Al tocar un hexágono de la fila del Senado, la ficha abre primero el registro del Senado, y lo mismo con la Cámara.</p>
+<p><strong>Plenarias de Cámara y Senado.</strong> Cada sección repite sus artículos dos veces: la primera fila es la plenaria de la Cámara y la segunda, la del Senado. Cada hexágono toma el color de lo ocurrido en esa corporación: verde si se aprobó, rojo si se negó, gris si se aplazó o retiró, fucsia si tiene una proposición radicada por la jefe, turquesa si tiene una firmada por ella aún sin radicar y amarillo si tiene otra proposición registrada; en azul o naranja queda la guía de voto mientras no se vote. Al tocar un hexágono de la fila del Senado, la ficha abre primero el registro del Senado, y lo mismo con la Cámara.</p>
 <p><strong>Cómo registrar.</strong> Active el modo edición con la clave de GitHub. En la ficha de cada artículo, cada corporación tiene su propio formulario de votación, con resultado, votos, fecha y nota, y su propia lista de proposiciones. Una proposición puede marcarse para radicarse en las dos corporaciones.</p>
 <p><strong>Números.</strong> El número grande es el de la ponencia para plenaria; el pequeño, el del texto aprobado en primer debate. Del 55 al 76 bajan uno, del 77 al 111 suben uno y del 113 en adelante no cambian.</p>
 <p>Elaboró: UTL de la Representante <strong>Hilda Gutiérrez</strong> · 15 de diciembre de 2026.</p>
@@ -257,7 +259,7 @@ function render(){
   list.hidden=vista!=='lista';panal.hidden=vista!=='panal';
   if(vista==='lista')list.innerHTML=R.map(x=>card(x,auto||opened.has(x.i))).join('');
   else{const g={};R.forEach(x=>(g[x.bloque]=g[x.bloque]||[]).push(x));
-    panal.innerHTML='<div class="ley"><span style="--c:var(--pur)">Guía de voto: Sí</span><span style="--c:#E8833A">Guía de voto: No</span><span style="--c:#6b4fa0">Nuevo, sin votar</span><span style="--c:#00838F">Proposición firmada por la jefe</span><span style="--c:#F2B705">Otra proposición registrada</span><span style="--c:#1b6e3a">Aprobado en plenaria</span><span style="--c:#b3261e">Negado en plenaria</span><span style="--c:#8a8a8a">Aplazado o retirado</span><span style="--c:#cfc6d4">Caído o eliminado</span><span>Número arriba: frente de la bancada · R1 a R4: polémica en redes · ⚡ el CD votó distinto · P: proposiciones en plenaria · ✎ proposiciones de la oficina · ✓ aprobado, ✕ negado y – aplazado en plenaria · cada sección repite sus artículos: arriba la plenaria de Cámara y abajo la de Senado</span></div>'+
+    panal.innerHTML='<div class="ley"><span style="--c:var(--pur)">Guía de voto: Sí</span><span style="--c:#E8833A">Guía de voto: No</span><span style="--c:#6b4fa0">Nuevo, sin votar</span><span style="--c:#C2185B">Radicada por la jefe</span><span style="--c:#00838F">Firmada por la jefe, sin radicar</span><span style="--c:#F2B705">Otra proposición registrada</span><span style="--c:#1b6e3a">Aprobado en plenaria</span><span style="--c:#b3261e">Negado en plenaria</span><span style="--c:#8a8a8a">Aplazado o retirado</span><span style="--c:#cfc6d4">Caído o eliminado</span><span>Número arriba: frente de la bancada · R1 a R4: polémica en redes · ⚡ el CD votó distinto · P: proposiciones en plenaria · ✎ proposiciones de la oficina · ✓ aprobado, ✕ negado y – aplazado en plenaria · cada sección repite sus artículos: arriba la plenaria de Cámara y abajo la de Senado</span></div>'+
     Object.entries(g).map(([t,xs])=>`<h2 class="${secCls(xs)}">${esc(t)}${secTag(xs)}</h2>${chs().map(ch=>`<div class="mir ${ch}"><div class="mirt">Plenaria de ${CHN[ch]}</div><div class="hx">${xs.map(x=>{const c=[x.n===null?'cai':(x.ap===null?'nuevo':(x.post==='Sí'?'Sí':(x.post==='No'?'No':'div'))),x.fr.length?'our':''].join(' ');const np=propsCh(x,ch).length;const hv=hexView(x,ch);const pc=hv.cls;const m=x.rd.map(r=>r.k).join(' ')+(x.dist?' ⚡':'')+(x.plen.length?' P':'')+(np?' ✎'+np:'');return `<button type="button" class="${c} ${pc}" style="${hv.st}" data-ch="${ch}" data-i="${x.i}" aria-label="Artículo ${esc(x.n??x.art)}: ${esc(x.tema)}">${x.fr.length?`<b>${x.fr.map(r=>r.k).join('·')}</b>`:''}${esc(x.n??x.art)}${m.trim()?`<i>${m.trim()}</i>`:''}${hv.marks}</button>`}).join('')}</div></div>`).join('')}`).join('');}
   empty.hidden=R.length>0;
   if(s&&R.length&&R.length<=3&&wide.matches)showSide(R[0].i);
@@ -287,7 +289,8 @@ try{TOK=localStorage.getItem('cd_tok')||''}catch(e){}
 D.forEach(x=>x.k=x.n!==null?'n'+x.n:'c'+x.art);
 const lvst=document.getElementById('lvst'),edbtn=document.getElementById('edbtn');
 const RES=['Sin votar','Aprobado','Aprobado con modificaciones','Negado','Aplazado','Retirado'];
-const EP=['Radicada','Avalada','Aprobada','Negada','Retirada','Archivada'];
+const AV=['Sin aval','Con aval','Aval parcial'];
+const EP=['Por radicar','Radicada','Avalada','Aprobada','Negada','Retirada','Archivada'];
 const CP=['Cámara','Senado','Ambas'];
 const TP=['Modificativa','Aditiva','Supresiva','Sustitutiva','Artículo nuevo'];
 let VIEW='ambas';try{VIEW=localStorage.getItem('cd_vw')||'ambas'}catch(e){}
@@ -299,7 +302,7 @@ function votCh(x,ch){const c=EST[x.k]?.[ch];return !!(c&&c.r&&c.r!=='Sin votar')
 function liveVot(x){return chs().some(ch=>votCh(x,ch))}
 function baseCol(x){return x.n===null?'#cfc6d4':(x.ap===null?'#6b4fa0':(x.fr.length?'#2A6FB8':(x.post==='No'?'#E8833A':(x.post==='Dividido'?'#c9b3e6':'#12355B'))))}
 function stCol(x,ch){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';
-  if(r==='Negado')return '#b3261e';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';const pp=propsCh(x,ch);if(pp.some(p=>p.hg))return '#00838F';if(pp.length)return '#F2B705';return ''}
+  if(r==='Negado')return '#b3261e';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';const pp=propsCh(x,ch);if(pp.some(p=>p.hg&&p.e==='Radicada'))return '#C2185B';if(pp.some(p=>p.hg))return '#00838F';if(pp.length)return '#F2B705';return ''}
 function mark(x,ch,side){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';if(!r)return '';
   const k=r==='Negado'?'n':(r==='Aplazado'||r==='Retirado'?'z':'');const g=r==='Negado'?'✕':(k==='z'?'–':'✓');
   return `<u class="${side} ${k}" title="${CHN[ch]}: ${esc(r)}">${g}</u>`}
@@ -307,7 +310,7 @@ function hexView(x,ch){
   if(x.n===null)return {cls:'',st:'',marks:''};
   const c=stCol(x,ch);return {cls:c?'lc':'',st:c?`--bgc:${c}`:'',marks:mark(x,ch,'s')}}
 function secCls(xs){const v=xs.filter(x=>x.n!==null);const tot=v.length*chs().length;const nv=v.reduce((a,x)=>a+chs().filter(ch=>votCh(x,ch)).length,0);
-  if(tot&&nv===tot)return 'sT';if(nv)return 'sP';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>p.hg))))return 'sH';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).length)))return 'sR';return ''}
+  if(tot&&nv===tot)return 'sT';if(nv)return 'sP';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>p.hg&&p.e==='Radicada'))))return 'sM';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>p.hg))))return 'sH';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).length)))return 'sR';return ''}
 function secTag(xs){const v=xs.filter(x=>x.n!==null);let o='';
   chs().forEach(ch=>{const nv=v.filter(x=>votCh(x,ch)).length;if(v.length)o+=`<small>${CHN[ch]}: ${nv} de ${v.length} votados</small>`});
   const np=new Set();xs.forEach(x=>chs().forEach(ch=>propsCh(x,ch).forEach(p=>np.add(p.id))));const n=np.size;
@@ -362,7 +365,7 @@ function liveHTML(x){
   if(x.n===null)return '';
   const e=EST[x.k]||{props:[],cam:null,sen:null};
   const order=VIEW==='ambas'?(FCH==='sen'?['sen','cam']:['cam','sen']):[VIEW];
-  const pr=ch=>(e.props||[]).filter(p=>{const c=propCh(p);return c===ch||c==='ambas'}).map(p=>`<div class="op"><div class="who">${esc(p.a||'Sin autor')} · ${esc(p.t||'')}${propCh(p)==='ambas'?'<span class="cch">Cámara y Senado</span>':''}${p.hg?'<span class="cch hg">Firma de la jefe</span>':''}<span class="est ${esc(p.e)}">${esc(p.e||'Radicada')}</span></div>${p.ti?`<b>${esc(p.ti)}</b><br>`:''}${esc(p.x)}${p.co?`<div class="muted" style="margin-top:4px">Firman también: ${esc(p.co)}</div>`:''}${p.tx?`<details class="ptx"><summary>Texto de la proposición, tal como se radicó</summary><div>${esc(p.tx)}</div></details>`:''}${EDIT?`<div class="row" style="margin-top:6px"><select data-pc="${esc(p.id)}" aria-label="Corporación de la proposición">${opt(CP,p.c||'Cámara')}</select><select data-pe="${esc(p.id)}" aria-label="Estado de la proposición">${opt(EP,p.e)}</select><button type="button" class="mini" data-act="delp" data-id="${esc(p.id)}">Eliminar</button></div>`:''}</div>`).join('');
+  const pr=ch=>(e.props||[]).filter(p=>{const c=propCh(p);return c===ch||c==='ambas'}).map(p=>`<div class="op"><div class="who">${esc(p.a||'Sin autor')} · ${esc(p.t||'')}${propCh(p)==='ambas'?'<span class="cch">Cámara y Senado</span>':''}${p.hg?(p.e==='Radicada'?'<span class="cch rj">Radicada por la jefe</span>':'<span class="cch hg">Firma de la jefe</span>'):''}${p.av?`<span class="cch ${p.av==='Con aval'?'ca':'sa'}">${esc(p.av)}</span>`:''}<span class="est ${esc(p.e)}">${esc(p.e||'Radicada')}</span></div>${p.ti?`<b>${esc(p.ti)}</b><br>`:''}${esc(p.x)}${p.co?`<div class="muted" style="margin-top:4px">Firman también: ${esc(p.co)}</div>`:''}${p.tx?`<details class="ptx"><summary>Texto de la proposición, tal como se radicó</summary><div>${esc(p.tx)}</div></details>`:''}${EDIT?`<div class="row" style="margin-top:6px"><select data-pc="${esc(p.id)}" aria-label="Corporación de la proposición">${opt(CP,p.c||'Cámara')}</select><select data-pe="${esc(p.id)}" aria-label="Estado de la proposición">${opt(EP,p.e)}</select><select data-pa="${esc(p.id)}" aria-label="Aval del Gobierno">${opt(AV,p.av||'Sin aval')}</select><button type="button" class="mini" data-act="delp" data-id="${esc(p.id)}">Eliminar</button></div>`:''}</div>`).join('');
   const blk=ch=>{const c=e[ch];const N=CHN[ch];const nota=ch==='sen'?(e.notaS||''):(e.nota||'');
     return `<div class="chb ${ch} ${ch===order[0]?'fc':''}" data-ch="${ch}"><h3>Plenaria de ${N}</h3>
     <div class="pls1 ${vcls(c)}">${vtxt(c)}${nota?`<div class="muted">${esc(nota)}</div>`:''}</div>
@@ -382,8 +385,9 @@ document.addEventListener('click',e=>{
   if(b.dataset.act==='vot'){const v={r:q('fr_r').value,si:q('fr_s').value.replace(/\D/g,''),no:q('fr_n').value.replace(/\D/g,''),f:q('fr_f').value};const o=q('fr_o').value.trim();
     FCH=ch;save(x,en=>{en[ch]=v;if(ch==='sen')en.notaS=o;else en.nota=o},'Votación en '+CHN[ch])}
 });
-document.addEventListener('change',e=>{const s=e.target.closest('[data-pe],[data-pc]');if(!s)return;const x=xOf(s);
+document.addEventListener('change',e=>{const s=e.target.closest('[data-pe],[data-pc],[data-pa]');if(!s)return;const x=xOf(s);
   if(s.dataset.pe){const id=s.dataset.pe,v=s.value;save(x,en=>{const p=(en.props||[]).find(q=>q.id===id);if(p)p.e=v},'Estado de proposición')}
+  else if(s.dataset.pa){const id=s.dataset.pa,v=s.value;save(x,en=>{const p=(en.props||[]).find(q=>q.id===id);if(p)p.av=v},'Aval de proposición')}
   else{const id=s.dataset.pc,v=s.value;save(x,en=>{const p=(en.props||[]).find(q=>q.id===id);if(p)p.c=v},'Corporación de proposición')}});
 function setView(v){VIEW=v;try{localStorage.setItem('cd_vw',v)}catch(e){}document.querySelectorAll('.vw button').forEach(b=>b.setAttribute('aria-selected',b.dataset.vw===v?'true':'false'));redraw();stat()}
 document.querySelectorAll('.vw button').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.vw)));
