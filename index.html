@@ -44,7 +44,7 @@ header p{margin:0 0 12px;color:#dbe6f3;font-size:14px}
 <div class="lab">Ver solo</div>
 <div class="chips" id="vistas"></div>
 <div class="row"><span id="cnt"></span><button type="button" id="limpiar" hidden>Quitar filtros</button></div>
-<div class="row lvbar"><button type="button" id="edbtn" class="edb">Modo edición</button><span id="lvst">Conectando con el estado de plenaria…</span></div>
+<div class="row lvbar"><span class="vw" role="tablist" aria-label="Corporación"><button type="button" data-vw="ambas" role="tab">Cámara y Senado</button><button type="button" data-vw="cam" role="tab">Cámara</button><button type="button" data-vw="sen" role="tab">Senado</button></span><button type="button" id="edbtn" class="edb">Modo edición</button><span id="lvst">Conectando con el estado de plenaria…</span></div>
 </div></header>
 <style>
 main{padding-top:18px;padding-bottom:40px}
@@ -114,6 +114,16 @@ footer p{max-width:80ch}
 #shc .det{padding-left:4px}
 
 .lvbar{margin-top:8px}
+.vw{display:inline-flex;background:#0a1f38;border-radius:999px;padding:3px}
+.vw button{font:700 14px "Times New Roman",Times,serif;border:0;background:transparent;color:#dbe6f3;border-radius:999px;padding:7px 12px;min-height:36px;cursor:pointer}
+.vw button[aria-selected="true"]{background:#fff;color:#12355B}
+.hx button.lc{background:var(--bgc)!important;color:#fff!important;text-shadow:0 0 3px rgba(0,0,0,.6)}
+.hx button.lc i{color:#fff!important}
+.hx button.lc::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:0;border-left:var(--mid,0) solid rgba(255,255,255,.85)}
+.hx button u.s{right:4px;left:auto}.hx button u.c{left:4px;right:auto}
+.hx button u.z{background:#8a8a8a}.hx button u.r{background:#F2B705;color:#111}
+.cch{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:0 7px;margin-left:4px;background:#e8eff8;color:#12355B;border:1px solid #12355B}
+.cch.s{background:#fdf1e7;color:#7a3a0e;border-color:#7a3a0e}
 .edb{font:700 14px "Times New Roman",Times,serif;border:0;background:#fff;color:#12355B;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
 .edb.on{background:#8FC1F2;color:#0d2440}.edb.sec{background:var(--pur2);color:var(--ink)}
 #lvst{font-size:13px;color:#dbe6f3}
@@ -183,9 +193,9 @@ const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 D.forEach((x,i)=>{x.i=i;x.txt=norm([x.tema,x.res,x.nov,x.bloque,x.prop1,x.quien1,x.plen.map(p=>p.q+' '+p.t).join(' '),x.fr.map(r=>r.t+' '+r.x).join(' '),x.rd.map(r=>r.t+' '+r.x).join(' '),x.dist].join(' '))});
 function pass(x){
   if(tm!=='Todos'&&x.bloque!==tm)return false;
-  if(f==='vot')return liveVot(x);
-  if(f==='pend')return x.n!==null&&!liveVot(x);
-  if(f==='ofi')return (EST[x.k]?.props||[]).length>0;
+  if(f==='vot')return chs().some(ch=>votCh(x,ch));
+  if(f==='pend')return x.n!==null&&chs().some(ch=>!votCh(x,ch));
+  if(f==='ofi')return chs().some(ch=>propsCh(x,ch).length>0);
   if(f==='frente')return x.fr.length>0;
   if(f==='redes')return x.rd.length>0;
   if(f==='dist')return !!x.dist;
@@ -235,8 +245,8 @@ function render(){
   list.hidden=vista!=='lista';panal.hidden=vista!=='panal';
   if(vista==='lista')list.innerHTML=R.map(x=>card(x,auto||opened.has(x.i))).join('');
   else{const g={};R.forEach(x=>(g[x.bloque]=g[x.bloque]||[]).push(x));
-    panal.innerHTML='<div class="ley"><span style="--c:var(--pur)">El CD votó Sí</span><span style="--c:#E8833A">El CD votó No</span><span style="--c:#6b4fa0">Nuevo, sin votar</span><span style="--c:#F2B705">Con proposición de la oficina</span><span style="--c:#1b6e3a">Aprobado en plenaria</span><span style="--c:#b3261e">Negado en plenaria</span><span style="--c:#8a8a8a">Aplazado o retirado</span><span style="--c:#cfc6d4">Caído o eliminado</span><span>Número arriba: frente de la bancada · R1 a R4: polémica en redes · ⚡ el CD votó distinto · P: proposiciones en plenaria · ✎ proposiciones de la oficina · ✓ o ✕ ya votado en plenaria de Cámara</span></div>'+
-    Object.entries(g).map(([t,xs])=>`<h2 class="${secCls(xs)}">${esc(t)}${secTag(xs)}</h2><div class="hx">${xs.map(x=>{const c=[x.n===null?'cai':(x.ap===null?'nuevo':(x.post==='Sí'?'Sí':(x.post==='No'?'No':'div'))),x.fr.length?'our':''].join(' ');const np=(EST[x.k]?.props||[]).length;const pc=plCls(x);const m=x.rd.map(r=>r.k).join(' ')+(x.dist?' ⚡':'')+(x.plen.length?' P':'')+(np?' ✎'+np:'');const vc=EST[x.k]?.cam;return `<button type="button" class="${c} ${pc}" data-i="${x.i}" aria-label="Artículo ${esc(x.n??x.art)}: ${esc(x.tema)}">${x.fr.length?`<b>${x.fr.map(r=>r.k).join('·')}</b>`:''}${esc(x.n??x.art)}${m.trim()?`<i>${m.trim()}</i>`:''}${vc&&vc.r!=='Sin votar'?`<u class="${vc.r==='Negado'?'n':''}">${vc.r==='Negado'?'✕':(vc.r==='Aplazado'||vc.r==='Retirado'?'–':'✓')}</u>`:''}</button>`}).join('')}</div>`).join('');}
+    panal.innerHTML='<div class="ley"><span style="--c:var(--pur)">El CD votó Sí</span><span style="--c:#E8833A">El CD votó No</span><span style="--c:#6b4fa0">Nuevo, sin votar</span><span style="--c:#F2B705">Con proposición de la oficina</span><span style="--c:#1b6e3a">Aprobado en plenaria</span><span style="--c:#b3261e">Negado en plenaria</span><span style="--c:#8a8a8a">Aplazado o retirado</span><span style="--c:#cfc6d4">Caído o eliminado</span><span>Número arriba: frente de la bancada · R1 a R4: polémica en redes · ⚡ el CD votó distinto · P: proposiciones en plenaria · ✎ proposiciones de la oficina · ✓ aprobado, ✕ negado y – aplazado en plenaria · en la vista Cámara y Senado, mitad izquierda Cámara y mitad derecha Senado</span></div>'+
+    Object.entries(g).map(([t,xs])=>`<h2 class="${secCls(xs)}">${esc(t)}${secTag(xs)}</h2><div class="hx">${xs.map(x=>{const c=[x.n===null?'cai':(x.ap===null?'nuevo':(x.post==='Sí'?'Sí':(x.post==='No'?'No':'div'))),x.fr.length?'our':''].join(' ');const np=chs().reduce((a,ch)=>a+propsCh(x,ch).length,0);const hv=hexView(x);const pc=hv.cls;const m=x.rd.map(r=>r.k).join(' ')+(x.dist?' ⚡':'')+(x.plen.length?' P':'')+(np?' ✎'+np:'');return `<button type="button" class="${c} ${pc}" style="${hv.st}" data-i="${x.i}" aria-label="Artículo ${esc(x.n??x.art)}: ${esc(x.tema)}">${x.fr.length?`<b>${x.fr.map(r=>r.k).join('·')}</b>`:''}${esc(x.n??x.art)}${m.trim()?`<i>${m.trim()}</i>`:''}${hv.marks}</button>`}).join('')}</div>`).join('');}
   empty.hidden=R.length>0;
   if(s&&R.length&&R.length<=3&&wide.matches)showSide(R[0].i);
   else if(sel_i!==null)panal.querySelectorAll('.hx button').forEach(h=>h.setAttribute('aria-current',+h.dataset.i===sel_i));
@@ -265,12 +275,32 @@ D.forEach(x=>x.k=x.n!==null?'n'+x.n:'c'+x.art);
 const lvst=document.getElementById('lvst'),edbtn=document.getElementById('edbtn');
 const RES=['Sin votar','Aprobado','Aprobado con modificaciones','Negado','Aplazado','Retirado'];
 const EP=['Radicada','Avalada','Aprobada','Negada','Retirada','Archivada'];
+const CP=['Cámara','Senado','Ambas'];
 const TP=['Modificativa','Aditiva','Supresiva','Sustitutiva','Artículo nuevo'];
-function plCls(x){const c=EST[x.k]?.cam||EST[x.k]?.sen;const cm=EST[x.k]?.cam;const r=(cm&&cm.r&&cm.r!=='Sin votar')?cm.r:'';
-  if(r==='Negado')return 'pN';if(r==='Aplazado'||r==='Retirado')return 'pZ';if(r)return 'pA';if((EST[x.k]?.props||[]).length)return 'pR';return ''}
-function secCls(xs){const v=xs.filter(x=>x.n!==null);const nv=v.filter(liveVot).length;if(v.length&&nv===v.length)return 'sT';if(nv)return 'sP';if(xs.some(x=>(EST[x.k]?.props||[]).length))return 'sR';return ''}
-function secTag(xs){const v=xs.filter(x=>x.n!==null);const nv=v.filter(liveVot).length;const np=xs.reduce((a,x)=>a+(EST[x.k]?.props||[]).length,0);return (v.length?`<small>${nv} de ${v.length} votados</small>`:'')+(np?`<small>${np} ${np===1?'proposición':'proposiciones'}</small>`:'')}
-function liveVot(x){const c=EST[x.k]?.cam;return !!(c&&c.r&&c.r!=='Sin votar')}
+let VIEW='ambas';try{VIEW=localStorage.getItem('cd_vw')||'ambas'}catch(e){}
+const CHN={cam:'Cámara',sen:'Senado'};
+function chs(){return VIEW==='ambas'?['cam','sen']:[VIEW]}
+function propCh(p){return p.c==='Senado'?'sen':(p.c==='Ambas'?'ambas':'cam')}
+function propsCh(x,ch){return (EST[x.k]?.props||[]).filter(p=>{const c=propCh(p);return c===ch||c==='ambas'})}
+function votCh(x,ch){const c=EST[x.k]?.[ch];return !!(c&&c.r&&c.r!=='Sin votar')}
+function liveVot(x){return chs().some(ch=>votCh(x,ch))}
+function baseCol(x){return x.n===null?'#cfc6d4':(x.ap===null?'#6b4fa0':(x.fr.length?'#2A6FB8':(x.post==='No'?'#E8833A':(x.post==='Dividido'?'#c9b3e6':'#12355B'))))}
+function stCol(x,ch){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';
+  if(r==='Negado')return '#b3261e';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';if(propsCh(x,ch).length)return '#F2B705';return ''}
+function mark(x,ch,side){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';if(!r)return '';
+  const k=r==='Negado'?'n':(r==='Aplazado'||r==='Retirado'?'z':'');const g=r==='Negado'?'✕':(k==='z'?'–':'✓');
+  return `<u class="${side} ${k}" title="${CHN[ch]}: ${esc(r)}">${g}</u>`}
+function hexView(x){
+  if(x.n===null)return {cls:'',st:'',marks:''};
+  if(VIEW==='ambas'){const l=stCol(x,'cam'),r=stCol(x,'sen');if(!l&&!r)return {cls:'',st:'',marks:''};
+    const b=baseCol(x);return {cls:'lc',st:`--bgc:linear-gradient(90deg,${l||b} 0 50%,${r||b} 50% 100%);--mid:2px`,marks:mark(x,'cam','c')+mark(x,'sen','s')}}
+  const c=stCol(x,VIEW);return {cls:c?'lc':'',st:c?`--bgc:${c}`:'',marks:mark(x,VIEW,'s')}}
+function secCls(xs){const v=xs.filter(x=>x.n!==null);const tot=v.length*chs().length;const nv=v.reduce((a,x)=>a+chs().filter(ch=>votCh(x,ch)).length,0);
+  if(tot&&nv===tot)return 'sT';if(nv)return 'sP';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).length)))return 'sR';return ''}
+function secTag(xs){const v=xs.filter(x=>x.n!==null);let o='';
+  chs().forEach(ch=>{const nv=v.filter(x=>votCh(x,ch)).length;if(v.length)o+=`<small>${CHN[ch]}: ${nv} de ${v.length} votados</small>`});
+  const np=new Set();xs.forEach(x=>chs().forEach(ch=>propsCh(x,ch).forEach(p=>np.add(p.id))));const n=np.size;
+  return o+(n?`<small>${n} ${n===1?'proposición':'proposiciones'}</small>`:'')}
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 const b64e=s=>{const b=new TextEncoder().encode(s);let o='';b.forEach(c=>o+=String.fromCharCode(c));return btoa(o)};
 function hdr(){const h={'Accept':'application/vnd.github+json'};if(TOK&&EDIT)h.Authorization='Bearer '+TOK;return h}
@@ -288,7 +318,7 @@ async function load(force){
   ETAG=r.headers.get('ETag');const j=await r.json();SHA=j.sha;const t=b64d(j.content);LAST=t;EST=JSON.parse(t||'{}');return true;
 }
 function hora(){return new Date().toLocaleTimeString('es-CO',{hour:'2-digit',minute:'2-digit'})}
-function stat(t){const v=D.filter(liveVot).length;lvst.textContent=(t||'Plenaria sincronizada a las '+hora())+' · '+v+(v===1?' artículo votado':' artículos votados')+' en Cámara'+(EDIT?' · modo edición activo':'')}
+function stat(t){const vc=D.filter(x=>votCh(x,'cam')).length,vs=D.filter(x=>votCh(x,'sen')).length;lvst.textContent=(t||'Plenaria sincronizada a las '+hora())+' · Cámara: '+vc+' votados · Senado: '+vs+' votados'+(EDIT?' · modo edición activo':'')}
 function redraw(){
   const sc=document.querySelector('#side')?.scrollTop, hc=document.querySelector('#sheet .sh')?.scrollTop;
   render();
@@ -319,7 +349,7 @@ function vcls(c){if(!c||!c.r||c.r==='Sin votar')return '';return c.r==='Negado'?
 function liveHTML(x){
   if(x.n===null)return '';
   const e=EST[x.k]||{props:[],cam:null,sen:null};
-  const ps=(e.props||[]).map(p=>`<div class="op"><div class="who">${esc(p.a||'Sin autor')} · ${esc(p.t||'')}<span class="est ${esc(p.e)}">${esc(p.e||'Radicada')}</span></div>${esc(p.x)}${EDIT?`<div class="row" style="margin-top:6px"><select data-pe="${esc(p.id)}" aria-label="Estado de la proposición">${opt(EP,p.e)}</select><button type="button" class="mini" data-act="delp" data-id="${esc(p.id)}">Eliminar</button></div>`:''}</div>`).join('');
+  const ps=(e.props||[]).filter(p=>VIEW==='ambas'||propCh(p)===VIEW||propCh(p)==='ambas').map(p=>`<div class="op"><div class="who">${esc(p.a||'Sin autor')} · ${esc(p.t||'')}<span class="cch ${propCh(p)==='sen'?'s':''}">${esc(p.c||'Cámara')}</span><span class="est ${esc(p.e)}">${esc(p.e||'Radicada')}</span></div>${esc(p.x)}${EDIT?`<div class="row" style="margin-top:6px"><select data-pc="${esc(p.id)}" aria-label="Corporación de la proposición">${opt(CP,p.c||'Cámara')}</select><select data-pe="${esc(p.id)}" aria-label="Estado de la proposición">${opt(EP,p.e)}</select><button type="button" class="mini" data-act="delp" data-id="${esc(p.id)}">Eliminar</button></div>`:''}</div>`).join('');
   const vf=(lab,c,pre)=>`<div><label>${lab}</label><div class="g3"><select id="${pre}r">${opt(RES,c?.r||'Sin votar')}</select><input id="${pre}s" inputmode="numeric" placeholder="Votos sí" value="${esc(c?.si??'')}"><input id="${pre}n" inputmode="numeric" placeholder="Votos no" value="${esc(c?.no??'')}"><input id="${pre}f" type="date" value="${esc(c?.f??'')}"></div></div>`;
   return `<div class="lv" data-k="${esc(x.k)}"><h3>Plenaria</h3>
   <div class="pls"><div class="${vcls(e.cam)}"><b>Cámara</b><br>${vtxt(e.cam)}</div><div class="${vcls(e.sen)}"><b>Senado</b><br>${vtxt(e.sen)}</div></div>
@@ -327,20 +357,25 @@ function liveHTML(x){
   ${EDIT?`<div class="frm">${vf('Votación en Cámara',e.cam,'vc')}${vf('Votación en Senado',e.sen,'vs')}<label>Nota</label><input id="vno" value="${esc(e.nota||'')}" placeholder="Por ejemplo: se votó en bloque con los arts. 20 a 25"><button type="button" class="mini p" data-act="vot">Guardar votación</button></div>`:''}
   <h3>Proposiciones de la oficina en plenaria</h3>
   ${ps||'<p class="muted">No hay proposiciones registradas.</p>'}
-  ${EDIT?`<div class="frm"><label>Nueva proposición</label><div class="g3" style="grid-template-columns:2fr 1fr"><input id="npa" placeholder="Autor" value="HR Hilda Gutiérrez"><select id="npt">${opt(TP,'Modificativa')}</select></div><textarea id="npx" rows="3" placeholder="Qué propone"></textarea><button type="button" class="mini p" data-act="addp">Agregar proposición</button></div>`:''}
+  ${EDIT?`<div class="frm"><label>Nueva proposición</label><div class="g3" style="grid-template-columns:2fr 1fr 1fr"><input id="npa" placeholder="Autor" value="HR Hilda Gutiérrez"><select id="npt">${opt(TP,'Modificativa')}</select><select id="npc" aria-label="Corporación">${opt(CP,VIEW==='sen'?'Senado':'Cámara')}</select></div><textarea id="npx" rows="3" placeholder="Qué propone"></textarea><button type="button" class="mini p" data-act="addp">Agregar proposición</button></div>`:''}
   </div>`;
 }
 function xOf(el){const k=el.closest('.lv')?.dataset.k;return D.find(x=>x.k===k)}
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;const x=xOf(b);if(!x)return;const lv=b.closest('.lv');const g=id=>lv.querySelector('#'+id);
   if(b.dataset.act==='addp'){const tx=g('npx').value.trim();if(!tx){g('npx').focus();return}
-    const p={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),a:g('npa').value.trim(),t:g('npt').value,x:tx,e:'Radicada',f:new Date().toISOString().slice(0,10)};
+    const p={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),a:g('npa').value.trim(),t:g('npt').value,c:g('npc').value,x:tx,e:'Radicada',f:new Date().toISOString().slice(0,10)};
     save(x,en=>{en.props=en.props||[];if(!en.props.some(q=>q.id===p.id))en.props.push(p)},'Proposición nueva')}
   if(b.dataset.act==='delp'){if(!confirm('¿Eliminar esta proposición del registro?'))return;const id=b.dataset.id;save(x,en=>{en.props=(en.props||[]).filter(q=>q.id!==id)},'Elimina proposición')}
   if(b.dataset.act==='vot'){const rd=p=>({r:g(p+'r').value,si:g(p+'s').value.replace(/\D/g,''),no:g(p+'n').value.replace(/\D/g,''),f:g(p+'f').value});
     const c=rd('vc'),sn=rd('vs'),no=g('vno').value.trim();save(x,en=>{en.cam=c;en.sen=sn;en.nota=no},'Votación en plenaria')}
 });
-document.addEventListener('change',e=>{const s=e.target.closest('[data-pe]');if(!s)return;const x=xOf(s);const id=s.dataset.pe,v=s.value;save(x,en=>{const p=(en.props||[]).find(q=>q.id===id);if(p)p.e=v},'Estado de proposición')});
+document.addEventListener('change',e=>{const s=e.target.closest('[data-pe],[data-pc]');if(!s)return;const x=xOf(s);
+  if(s.dataset.pe){const id=s.dataset.pe,v=s.value;save(x,en=>{const p=(en.props||[]).find(q=>q.id===id);if(p)p.e=v},'Estado de proposición')}
+  else{const id=s.dataset.pc,v=s.value;save(x,en=>{const p=(en.props||[]).find(q=>q.id===id);if(p)p.c=v},'Corporación de proposición')}});
+function setView(v){VIEW=v;try{localStorage.setItem('cd_vw',v)}catch(e){}document.querySelectorAll('.vw button').forEach(b=>b.setAttribute('aria-selected',b.dataset.vw===v?'true':'false'));redraw();stat()}
+document.querySelectorAll('.vw button').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.vw)));
+document.querySelectorAll('.vw button').forEach(b=>b.setAttribute('aria-selected',b.dataset.vw===VIEW?'true':'false'));
 const dlg=document.getElementById('tokdlg'),tin=document.getElementById('tokin'),tmsg=document.getElementById('tokmsg');
 function setEdit(on){EDIT=on;edbtn.textContent=on?'Salir de edición':'Modo edición';edbtn.classList.toggle('on',on);ETAG=null;sync(true).then(redraw)}
 edbtn.addEventListener('click',()=>{if(EDIT){setEdit(false);return}if(TOK){setEdit(true);return}dlg.hidden=false;tmsg.textContent='';tin.value='';tin.focus()});
