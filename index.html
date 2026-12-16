@@ -299,10 +299,11 @@ function chs(){return VIEW==='ambas'?['cam','sen']:[VIEW]}
 function propCh(p){return p.c==='Senado'?'sen':(p.c==='Ambas'?'ambas':'cam')}
 function propsCh(x,ch){return (EST[x.k]?.props||[]).filter(p=>{const c=propCh(p);return c===ch||c==='ambas'})}
 function votCh(x,ch){const c=EST[x.k]?.[ch];return !!(c&&c.r&&c.r!=='Sin votar')}
+function own(p){return !!p.hg&&/Hilda/.test(p.a||'')}
 function liveVot(x){return chs().some(ch=>votCh(x,ch))}
 function baseCol(x){return x.n===null?'#cfc6d4':(x.ap===null?'#6b4fa0':(x.fr.length?'#2A6FB8':(x.post==='No'?'#E8833A':(x.post==='Dividido'?'#c9b3e6':'#12355B'))))}
 function stCol(x,ch){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';
-  if(r==='Negado')return '#b3261e';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';const pp=propsCh(x,ch);if(pp.some(p=>p.hg&&p.e==='Radicada'))return '#C2185B';if(pp.some(p=>p.hg))return '#00838F';if(pp.length)return '#F2B705';return ''}
+  if(r==='Negado')return '#b3261e';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';const pp=propsCh(x,ch);if(pp.some(p=>own(p)&&p.e==='Radicada'))return '#C2185B';if(pp.some(p=>own(p)))return '#00838F';if(pp.length)return '#F2B705';return ''}
 function mark(x,ch,side){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';if(!r)return '';
   const k=r==='Negado'?'n':(r==='Aplazado'||r==='Retirado'?'z':'');const g=r==='Negado'?'✕':(k==='z'?'–':'✓');
   return `<u class="${side} ${k}" title="${CHN[ch]}: ${esc(r)}">${g}</u>`}
@@ -310,7 +311,7 @@ function hexView(x,ch){
   if(x.n===null)return {cls:'',st:'',marks:''};
   const c=stCol(x,ch);return {cls:c?'lc':'',st:c?`--bgc:${c}`:'',marks:mark(x,ch,'s')}}
 function secCls(xs){const v=xs.filter(x=>x.n!==null);const tot=v.length*chs().length;const nv=v.reduce((a,x)=>a+chs().filter(ch=>votCh(x,ch)).length,0);
-  if(tot&&nv===tot)return 'sT';if(nv)return 'sP';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>p.hg&&p.e==='Radicada'))))return 'sM';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>p.hg))))return 'sH';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).length)))return 'sR';return ''}
+  if(tot&&nv===tot)return 'sT';if(nv)return 'sP';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>own(p)&&p.e==='Radicada'))))return 'sM';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).some(p=>own(p)))))return 'sH';if(xs.some(x=>chs().some(ch=>propsCh(x,ch).length)))return 'sR';return ''}
 function secTag(xs){const v=xs.filter(x=>x.n!==null);let o='';
   chs().forEach(ch=>{const nv=v.filter(x=>votCh(x,ch)).length;if(v.length)o+=`<small>${CHN[ch]}: ${nv} de ${v.length} votados</small>`});
   const np=new Set();xs.forEach(x=>chs().forEach(ch=>propsCh(x,ch).forEach(p=>np.add(p.id))));const n=np.size;
@@ -365,7 +366,7 @@ function liveHTML(x){
   if(x.n===null)return '';
   const e=EST[x.k]||{props:[],cam:null,sen:null};
   const order=VIEW==='ambas'?(FCH==='sen'?['sen','cam']:['cam','sen']):[VIEW];
-  const pr=ch=>(e.props||[]).filter(p=>{const c=propCh(p);return c===ch||c==='ambas'}).map(p=>`<div class="op"><div class="who">${esc(p.a||'Sin autor')} · ${esc(p.t||'')}${propCh(p)==='ambas'?'<span class="cch">Cámara y Senado</span>':''}${p.hg?(p.e==='Radicada'?'<span class="cch rj">Radicada por Hilda</span>':'<span class="cch hg">Firma de Hilda</span>'):''}${p.av?`<span class="cch ${p.av==='Con aval'?'ca':'sa'}">${esc(p.av)}</span>`:''}<span class="est ${esc(p.e)}">${esc(p.e||'Radicada')}</span></div>${p.ti?`<b>${esc(p.ti)}</b><br>`:''}${esc(p.x)}${p.co?`<div class="muted" style="margin-top:4px">Firman también: ${esc(p.co)}</div>`:''}${p.tx?`<details class="ptx"><summary>Texto de la proposición, tal como se radicó</summary><div>${esc(p.tx)}</div></details>`:''}${EDIT?`<div class="row" style="margin-top:6px"><select data-pc="${esc(p.id)}" aria-label="Corporación de la proposición">${opt(CP,p.c||'Cámara')}</select><select data-pe="${esc(p.id)}" aria-label="Estado de la proposición">${opt(EP,p.e)}</select><select data-pa="${esc(p.id)}" aria-label="Aval del Gobierno">${opt(AV,p.av||'Sin aval')}</select><button type="button" class="mini" data-act="delp" data-id="${esc(p.id)}">Eliminar</button></div>`:''}</div>`).join('');
+  const pr=ch=>(e.props||[]).filter(p=>{const c=propCh(p);return c===ch||c==='ambas'}).map(p=>`<div class="op"><div class="who">${esc(p.a||'Sin autor')} · ${esc(p.t||'')}${propCh(p)==='ambas'?'<span class="cch">Cámara y Senado</span>':''}${p.hg?(own(p)&&p.e==='Radicada'?'<span class="cch rj">Radicada por Hilda</span>':'<span class="cch hg">Firma de Hilda</span>'):''}${p.av?`<span class="cch ${p.av==='Con aval'?'ca':'sa'}">${esc(p.av)}</span>`:''}<span class="est ${esc(p.e)}">${esc(p.e||'Radicada')}</span></div>${p.ti?`<b>${esc(p.ti)}</b><br>`:''}${esc(p.x)}${p.co?`<div class="muted" style="margin-top:4px">Firman también: ${esc(p.co)}</div>`:''}${p.tx?`<details class="ptx"><summary>Texto de la proposición, tal como se radicó</summary><div>${esc(p.tx)}</div></details>`:''}${EDIT?`<div class="row" style="margin-top:6px"><select data-pc="${esc(p.id)}" aria-label="Corporación de la proposición">${opt(CP,p.c||'Cámara')}</select><select data-pe="${esc(p.id)}" aria-label="Estado de la proposición">${opt(EP,p.e)}</select><select data-pa="${esc(p.id)}" aria-label="Aval del Gobierno">${opt(AV,p.av||'Sin aval')}</select><button type="button" class="mini" data-act="delp" data-id="${esc(p.id)}">Eliminar</button></div>`:''}</div>`).join('');
   const blk=ch=>{const c=e[ch];const N=CHN[ch];const nota=ch==='sen'?(e.notaS||''):(e.nota||'');
     return `<div class="chb ${ch} ${ch===order[0]?'fc':''}" data-ch="${ch}"><h3>Plenaria de ${N}</h3>
     <div class="pls1 ${vcls(c)}">${vtxt(c)}${nota?`<div class="muted">${esc(nota)}</div>`:''}</div>
