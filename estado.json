@@ -370,25 +370,29 @@
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n3": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n6": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n10": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n27": {
   "props": [],
@@ -400,60 +404,70 @@
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n92": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n93": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n94": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n95": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n102": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n103": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n104": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n105": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  },
  "n108": {
   "props": [],
   "cam": null,
   "sen": null,
-  "blq": "Primer bloque"
+  "blq": "Primer bloque",
+  "npa": "Cámara"
  }
 }
