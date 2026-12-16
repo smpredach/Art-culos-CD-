@@ -368,106 +368,181 @@
  },
  "n2": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n3": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n6": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n10": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n27": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia"
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n91": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n92": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n93": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n94": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n95": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n102": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n103": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n104": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n105": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  },
  "n108": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": null,
-  "blq": "Registro abierto en Cámara: se vota SÍ, tal cual viene en la ponencia",
-  "npa": "Cámara"
+  "npa": "Cámara",
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
  }
 }
