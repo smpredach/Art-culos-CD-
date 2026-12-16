@@ -259,7 +259,7 @@ function render(){
   list.hidden=vista!=='lista';panal.hidden=vista!=='panal';
   if(vista==='lista')list.innerHTML=R.map(x=>card(x,auto||opened.has(x.i))).join('');
   else{const g={};R.forEach(x=>(g[x.bloque]=g[x.bloque]||[]).push(x));
-    panal.innerHTML='<div class="ley"><span style="--c:var(--pur)">Guía de voto: Sí</span><span style="--c:#E8833A">Guía de voto: No</span><span style="--c:#6b4fa0">Nuevo, sin votar</span><span style="--c:#C2185B">Autoría de Hilda</span><span style="--c:#00838F">Proposición en Cámara</span><span style="--c:#F2B705">Proposición en Senado</span><span style="--c:#FF8F00">Registro abierto en Cámara</span><span style="--c:#fff;outline:1px solid #b3261e">NA: proposiciones no avaladas en Cámara</span><span style="--c:#1b6e3a">Aprobado en plenaria</span><span style="--c:#b3261e">Negado en plenaria</span><span style="--c:#8a8a8a">Aplazado o retirado</span><span style="--c:#cfc6d4">Caído o eliminado</span><span>Número arriba: frente de la bancada · R1 a R4: polémica en redes · ⚡ el CD votó distinto · P: proposiciones en plenaria · ✎ proposiciones de la oficina · ✓ aprobado, ✕ negado y – aplazado en plenaria · cada sección repite sus artículos: arriba la plenaria de Cámara y abajo la de Senado</span></div>'+
+    panal.innerHTML='<div class="ley"><span style="--c:var(--pur)">Guía de voto: Sí</span><span style="--c:#E8833A">Guía de voto: No</span><span style="--c:#6b4fa0">Nuevo, sin votar</span><span style="--c:#C2185B">Autoría de Hilda</span><span style="--c:#00838F">Proposición en Cámara</span><span style="--c:#F2B705">Proposición en Senado</span><span style="--c:#FF8F00">Registro abierto en Cámara</span><span style="--c:#fff;outline:1px solid #b3261e">NA: proposiciones no avaladas en Cámara</span><span style="--c:#1b6e3a">Aprobado en plenaria</span><span style="--c:#b3261e">Negado en plenaria</span><span style="--c:#6d5f7a">Eliminado en plenaria</span><span style="--c:#8a8a8a">Aplazado o retirado</span><span style="--c:#cfc6d4">Caído o eliminado</span><span>Número arriba: frente de la bancada · R1 a R4: polémica en redes · ⚡ el CD votó distinto · P: proposiciones en plenaria · ✎ proposiciones de la oficina · ✓ aprobado, ✕ negado y – aplazado en plenaria · cada sección repite sus artículos: arriba la plenaria de Cámara y abajo la de Senado</span></div>'+
     Object.entries(g).map(([t,xs])=>`<h2 class="${secCls(xs)}">${esc(t)}${secTag(xs)}</h2>${chs().map(ch=>`<div class="mir ${ch}"><div class="mirt">Plenaria de ${CHN[ch]}</div><div class="hx">${xs.map(x=>{const c=[x.n===null?'cai':(x.ap===null?'nuevo':(x.post==='Sí'?'Sí':(x.post==='No'?'No':'div'))),x.fr.length?'our':''].join(' ');const np=propsCh(x,ch).length;const hv=hexView(x,ch);const pc=hv.cls;const m=x.rd.map(r=>r.k).join(' ')+(x.dist?' ⚡':'')+(x.plen.length?' P':'')+(np?' ✎'+np:'');return `<button type="button" class="${c} ${pc}" style="${hv.st}" data-ch="${ch}" data-i="${x.i}" aria-label="Artículo ${esc(x.n??x.art)}: ${esc(x.tema)}">${x.fr.length?`<b>${x.fr.map(r=>r.k).join('·')}</b>`:''}${esc(x.n??x.art)}${m.trim()?`<i>${m.trim()}</i>`:''}${hv.marks}</button>`}).join('')}</div></div>`).join('')}`).join('');}
   empty.hidden=R.length>0;
   if(s&&R.length&&R.length<=3&&wide.matches)showSide(R[0].i);
@@ -288,7 +288,7 @@ let EST={},SHA=null,ETAG=null,EDIT=false,TOK='';
 try{TOK=localStorage.getItem('cd_tok')||''}catch(e){}
 D.forEach(x=>x.k=x.n!==null?'n'+x.n:'c'+x.art);
 const lvst=document.getElementById('lvst'),edbtn=document.getElementById('edbtn');
-const RES=['Sin votar','Aprobado','Aprobado con modificaciones','Negado','Aplazado','Retirado'];
+const RES=['Sin votar','Aprobado','Aprobado con modificaciones','Negado','Eliminado','Aplazado','Retirado'];
 const AV=['Sin aval','Con aval','Aval parcial'];
 const EP=['Por radicar','Radicada','Avalada','Aprobada','Negada','Retirada','Archivada'];
 const CP=['Cámara','Senado','Ambas'];
@@ -303,9 +303,9 @@ function own(p){return p.au===true}
 function liveVot(x){return chs().some(ch=>votCh(x,ch))}
 function baseCol(x){return x.n===null?'#cfc6d4':(x.ap===null?'#6b4fa0':(x.fr.length?'#2A6FB8':(x.post==='No'?'#E8833A':(x.post==='Dividido'?'#c9b3e6':'#12355B'))))}
 function stCol(x,ch){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';
-  if(r==='Negado')return '#b3261e';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';if(ch==='cam'&&EST[x.k]?.blq)return '#FF8F00';const pp=propsCh(x,ch);if(pp.some(p=>own(p)))return '#C2185B';if(pp.length)return ch==='sen'?'#F2B705':'#00838F';return ''}
+  if(r==='Negado')return '#b3261e';if(r==='Eliminado')return '#6d5f7a';if(r==='Aplazado'||r==='Retirado')return '#8a8a8a';if(r)return '#1b6e3a';if(ch==='cam'&&EST[x.k]?.blq)return '#FF8F00';const pp=propsCh(x,ch);if(pp.some(p=>own(p)))return '#C2185B';if(pp.length)return ch==='sen'?'#F2B705':'#00838F';return ''}
 function mark(x,ch,side){const c=EST[x.k]?.[ch];const r=(c&&c.r&&c.r!=='Sin votar')?c.r:'';if(!r)return '';
-  const k=r==='Negado'?'n':(r==='Aplazado'||r==='Retirado'?'z':'');const g=r==='Negado'?'✕':(k==='z'?'–':'✓');
+  const k=(r==='Negado'||r==='Eliminado')?'n':(r==='Aplazado'||r==='Retirado'?'z':'');const g=(r==='Negado'||r==='Eliminado')?'✕':(k==='z'?'–':'✓');
   return `<u class="${side} ${k}" title="${CHN[ch]}: ${esc(r)}">${g}</u>`}
 function hexView(x,ch){
   if(x.n===null)return {cls:'',st:'',marks:''};
@@ -360,7 +360,7 @@ async function save(x,mut,msg){
 }
 function opt(a,v){return a.map(o=>`<option${o===v?' selected':''}>${esc(o)}</option>`).join('')}
 function vtxt(c){if(!c||!c.r||c.r==='Sin votar')return '<span class="muted">Pendiente de votar</span>';return `<b>${esc(c.r)}</b>${(c.si||c.no)?` · ${c.si||0} sí, ${c.no||0} no`:''}${c.f?` · ${esc(c.f.split('-').reverse().join('/'))}`:''}`}
-function vcls(c){if(!c||!c.r||c.r==='Sin votar')return '';return c.r==='Negado'?'neg':(c.r==='Aplazado'||c.r==='Retirado'?'apl':'ok')}
+function vcls(c){if(!c||!c.r||c.r==='Sin votar')return '';return (c.r==='Negado'||c.r==='Eliminado')?'neg':(c.r==='Aplazado'||c.r==='Retirado'?'apl':'ok')}
 let FCH='cam';
 function liveHTML(x){
   if(x.n===null)return '';
