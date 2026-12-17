@@ -212,7 +212,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n33": {
   "props": [
@@ -269,7 +275,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n39": {
   "props": [
@@ -288,7 +300,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n67": {
   "props": [
@@ -314,7 +332,7 @@
    {
     "a": "Rep. Pedro Alejandro Murcia, Centro Democrático",
     "c": "Cámara",
-    "e": "Radicada",
+    "e": "Aprobada",
     "f": "2026-12-15",
     "t": "Supresiva",
     "id": "cd-sup20",
@@ -325,8 +343,20 @@
     "tx": "PROPOSICIÓN SUPRESIVA\n\nProyecto de Ley número 477 de 2026 Cámara – 328 de 2026 Senado, \"por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones\".\n\nSuprímase el artículo 20 del Proyecto de Ley número 477 de 2026 Cámara – 328 de 2026 Senado, cuyo texto propuesto en segundo debate es el siguiente:\n\n[Se transcribe tachado el artículo 20, Sostenibilidad financiera del Seguro Obligatorio de Accidentes de Tránsito SOAT, con su parágrafo.]\n\nEn consecuencia, el artículo 20 del texto propuesto en segundo debate será eliminado y el articulado se renumerará en su orden.\n\nJUSTIFICACIÓN\n\nLa eliminación del artículo 20 busca evitar que se supriman los mecanismos de descuentos y tarifas diferenciales del Seguro Obligatorio de Accidentes de Tránsito, trasladando una mayor carga económica a los propietarios de vehículos y afectando directamente la capacidad adquisitiva de la clase media y de las familias colombianas. [Sigue la justificación completa en el documento radicado.]\n\nDel honorable Representante,\n\nPEDRO ALEJANDRO MURCIA\nRepresentante a la Cámara\nCircunscripción Internacional – Colombianos en el Exterior\n\n[Firmas adicionales: Melissa Orrego; Juan David Zuluaga; Jesús S.; Mateo Hidalgo, CD Caldas; Durgues E.; Ana Ligia Mora; Darwin Castellanos Romero; Edinson Rodríguez C., CITREP 9 Pacífico; Zandra Bernal; y otras firmas de lectura incierta]"
    }
   ],
-  "cam": null,
-  "sen": null
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara."
  },
  "n22": {
   "props": [
@@ -345,7 +375,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n23": {
   "props": [
@@ -364,7 +400,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n2": {
   "props": [],
@@ -422,8 +464,14 @@
    "no": "",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Se eliminó del articulado en la Plenaria de Cámara."
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "nota": "Se eliminó del articulado en la Plenaria de Cámara.",
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n91": {
   "props": [],
@@ -575,8 +623,14 @@
    "no": "",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara."
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara.",
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n19": {
   "props": [],
@@ -586,7 +640,57 @@
    "no": "",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara."
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara.",
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+ },
+ "n38": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+ },
+ "n41": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+ },
+ "n42": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+ },
+ "n43": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  }
 }
