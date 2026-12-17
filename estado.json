@@ -16,8 +16,8 @@
   ],
   "cam": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "80",
+   "no": "45",
    "f": "2026-12-16"
   },
   "sen": {
@@ -32,8 +32,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "100",
+   "no": "35",
    "f": "2026-12-16"
   },
   "sen": {
@@ -48,8 +48,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "105",
+   "no": "52",
    "f": "2026-12-16"
   },
   "sen": {
@@ -213,8 +213,8 @@
   ],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "133",
+   "no": "0",
    "f": "2026-12-16"
   },
   "sen": {
@@ -282,8 +282,8 @@
   ],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "133",
+   "no": "0",
    "f": "2026-12-16"
   },
   "sen": {
@@ -313,8 +313,8 @@
   ],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "133",
+   "no": "0",
    "f": "2026-12-16"
   },
   "sen": {
@@ -363,8 +363,8 @@
   ],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "149",
+   "no": "1",
    "f": "2026-12-16"
   },
   "sen": {
@@ -430,8 +430,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -442,8 +442,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -454,8 +454,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -466,8 +466,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -478,8 +478,8 @@
   "props": [],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "0",
+   "no": "144",
    "f": "2026-12-16"
   },
   "sen": {
@@ -488,15 +488,15 @@
    "no": "",
    "f": "2026-12-16"
   },
-  "nota": "Se eliminó del articulado en la Plenaria de Cámara.",
+  "nota": "Negado en la Plenaria de Cámara, 0 a 144: se suprime del articulado.",
   "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
  },
  "n91": {
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -507,8 +507,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -519,8 +519,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -531,8 +531,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -543,8 +543,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -555,8 +555,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -567,8 +567,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -579,8 +579,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -591,14 +591,14 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "58",
+   "no": "32",
    "f": "2026-12-16"
   },
   "npa": "Cámara",
@@ -609,14 +609,14 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "109",
+   "no": "48",
    "f": "2026-12-16"
   },
   "sen": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "58",
+   "no": "32",
    "f": "2026-12-16"
   },
   "npa": "Cámara",
@@ -627,8 +627,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "100",
+   "no": "35",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -637,20 +637,20 @@
  "n147": {
   "props": [],
   "cam": {
-   "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "r": "Aprobado",
+   "si": "100",
+   "no": "35",
    "f": "2026-12-16"
   },
   "sen": null,
-  "nota": "Votado con las proposiciones avaladas. Se votó Sí."
+  "nota": "Aprobado como venía en la ponencia, 100 a 35, votación separada."
  },
  "n18": {
   "props": [],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "128",
+   "no": "0",
    "f": "2026-12-16"
   },
   "sen": {
@@ -666,8 +666,8 @@
   "props": [],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "128",
+   "no": "0",
    "f": "2026-12-16"
   },
   "sen": {
@@ -683,8 +683,8 @@
   "props": [],
   "cam": {
    "r": "Eliminado",
-   "si": "",
-   "no": "",
+   "si": "133",
+   "no": "0",
    "f": "2026-12-16"
   },
   "sen": {
@@ -734,7 +734,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -745,7 +745,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -756,7 +756,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -767,7 +767,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -778,7 +778,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -789,7 +789,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -800,7 +800,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -811,7 +811,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -822,7 +822,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -833,7 +833,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -844,7 +844,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -855,7 +855,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -866,7 +866,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -877,7 +877,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -888,7 +888,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -899,7 +899,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -910,7 +910,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -921,7 +921,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -932,7 +932,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -943,7 +943,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -954,7 +954,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -965,7 +965,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -976,7 +976,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -987,7 +987,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -998,7 +998,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1009,7 +1009,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1020,7 +1020,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1031,7 +1031,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1042,7 +1042,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1053,7 +1053,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1064,7 +1064,7 @@
   "cam": null,
   "sen": {
    "r": "Aprobado",
-   "si": "",
+   "si": "58",
    "no": "",
    "f": "2026-12-16"
   },
@@ -1173,8 +1173,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "80",
+   "no": "45",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -1184,8 +1184,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "80",
+   "no": "45",
    "f": "2026-12-16"
   },
   "sen": null,
@@ -1195,8 +1195,8 @@
   "props": [],
   "cam": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "80",
+   "no": "45",
    "f": "2026-12-16"
   },
   "sen": null,
