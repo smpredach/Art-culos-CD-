@@ -577,9 +577,15 @@
    "no": "",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
  },
  "n108": {
   "props": [],
@@ -589,9 +595,15 @@
    "no": "",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
  },
  "n16": {
   "props": [],
@@ -692,5 +704,346 @@
    "f": "2026-12-16"
   },
   "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+ },
+ "n24": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n57": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n72": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n74": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n82": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n85": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n87": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n107": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n110": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n111": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n115": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n116": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n120": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n123": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n124": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n126": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n127": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n128": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n129": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n131": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n134": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n135": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n138": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n139": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n141": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n142": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n143": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n144": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n145": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n153": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
+ },
+ "n159": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "notaS": "Aprobado en bloque en la Plenaria de Senado."
  }
 }
