@@ -201,7 +201,7 @@
     "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
     "c": "Cámara",
     "hg": true,
-    "e": "Radicada",
+    "e": "Aprobada",
     "f": "2026-12-15",
     "co": "Hilda Gutiérrez; Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
     "id": "cd-elim32",
@@ -211,14 +211,20 @@
     "tx": "PROPOSICIÓN ELIMINATIVA\n\nElimínese el artículo 32 del texto aprobado en primer debate del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Se aprobó la eliminación en la Plenaria de Cámara, 16-12-2026."
  },
  "n33": {
   "props": [
@@ -264,7 +270,7 @@
     "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
     "c": "Cámara",
     "hg": true,
-    "e": "Radicada",
+    "e": "Aprobada",
     "f": "2026-12-15",
     "co": "Hilda Gutiérrez; Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
     "id": "cd-elim37",
@@ -274,14 +280,20 @@
     "tx": "PROPOSICIÓN ELIMINATIVA\n\nElimínese el artículo 37 del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Se aprobó la eliminación en la Plenaria de Cámara, 16-12-2026."
  },
  "n39": {
   "props": [
@@ -289,7 +301,7 @@
     "a": "Sen. Claudia Margarita Zuleta Murgas y Rep. Óscar Darío Pérez, bancada del Centro Democrático",
     "c": "Cámara",
     "hg": true,
-    "e": "Radicada",
+    "e": "Aprobada",
     "f": "2026-12-15",
     "co": "Hilda Gutiérrez; Melissa Orrego, A. Murcia, Arledy A., Ana Ligia Mora, Gregorio, Santiago, Durgues E., Jesús S. y una firma que termina en Pérez, entre otras manuscritas de lectura incierta",
     "id": "cd-elim39",
@@ -299,14 +311,20 @@
     "tx": "PROPOSICIÓN ELIMINATIVA\n\nElimínese el artículo 39 del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones.\n\nCLAUDIA MARGARITA ZULETA MURGAS, Senadora de la República\nORCAR DARIO PEREZ, Representante a la Cámara\n[Siguen firmas manuscritas de otros congresistas]"
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Se aprobó la eliminación en la Plenaria de Cámara, 16-12-2026."
  },
  "n67": {
   "props": [
@@ -663,14 +681,20 @@
  },
  "n38": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Se aprobó la eliminación en la Plenaria de Cámara, 16-12-2026."
  },
  "n41": {
   "props": [],
