@@ -243,7 +243,8 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
  },
  "n34": {
   "props": [
@@ -262,7 +263,8 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
  },
  "n37": {
   "props": [
@@ -1201,5 +1203,41 @@
   },
   "sen": null,
   "nota": "Aprobado como viene en la ponencia, 16-12-2026."
+ },
+ "n29": {
+  "props": [],
+  "cam": null,
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+ },
+ "n30": {
+  "props": [],
+  "cam": null,
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+ },
+ "n35": {
+  "props": [],
+  "cam": null,
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+ },
+ "n36": {
+  "props": [],
+  "cam": null,
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+ },
+ "n112": {
+  "props": [],
+  "cam": null,
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+ },
+ "n113": {
+  "props": [],
+  "cam": null,
+  "sen": null,
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
  }
 }
