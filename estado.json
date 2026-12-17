@@ -31,10 +31,10 @@
  "n17": {
   "props": [],
   "cam": {
-   "r": "Sin votar",
+   "r": "Aprobado con modificaciones",
    "si": "",
    "no": "",
-   "f": ""
+   "f": "2026-12-16"
   },
   "sen": {
    "r": "Sin votar",
@@ -42,7 +42,7 @@
    "no": "",
    "f": ""
   },
-  "nota": ""
+  "nota": "Votado con las proposiciones avaladas. Se votó Sí."
  },
  "n7": {
   "props": [],
@@ -544,5 +544,27 @@
   "sen": null,
   "npa": "Cámara",
   "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+ },
+ "n16": {
+  "props": [],
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Votado con las proposiciones avaladas. Se votó Sí."
+ },
+ "n147": {
+  "props": [],
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Votado con las proposiciones avaladas. Se votó Sí."
  }
 }
