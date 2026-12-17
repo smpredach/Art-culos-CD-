@@ -47,10 +47,10 @@
  "n7": {
   "props": [],
   "cam": {
-   "r": "Sin votar",
+   "r": "Aprobado",
    "si": "",
    "no": "",
-   "f": ""
+   "f": "2026-12-16"
   },
   "sen": {
    "r": "Sin votar",
@@ -58,7 +58,7 @@
    "no": "",
    "f": ""
   },
-  "nota": ""
+  "nota": "Aprobado tal cual viene en la ponencia."
  },
  "n31": {
   "props": [
