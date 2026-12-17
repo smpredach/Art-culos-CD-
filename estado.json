@@ -95,7 +95,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
  },
  "n96": {
   "props": [
@@ -116,8 +122,8 @@
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
@@ -160,7 +166,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
  },
  "n68": {
   "props": [
@@ -200,7 +212,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
  },
  "n32": {
   "props": [
@@ -257,8 +275,8 @@
   },
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado con proposiciones avaladas, 107 a 44.",
@@ -515,8 +533,8 @@
   },
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "npa": "Cámara",
@@ -550,8 +568,8 @@
   },
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "npa": "Cámara",
@@ -1306,8 +1324,8 @@
   },
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "nota": "Aprobado con proposiciones avaladas, 16-12-2026.",
@@ -1349,8 +1367,14 @@
    "no": "44",
    "f": "2026-12-17"
   },
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado con proposiciones avaladas, 107 a 44."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado con proposiciones avaladas, 107 a 44.",
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
  },
  "n30": {
   "props": [],
@@ -1362,8 +1386,8 @@
   },
   "sen": {
    "r": "Aprobado",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado con proposiciones avaladas, 107 a 44.",
@@ -1634,8 +1658,8 @@
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
@@ -1645,8 +1669,8 @@
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
-   "si": "",
-   "no": "",
+   "si": "56",
+   "no": "25",
    "f": "2026-12-17"
   },
   "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
@@ -1656,10 +1680,340 @@
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
+   "si": "56",
+   "no": "25",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
+ },
+ "n45": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n49": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n51": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n52": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n54": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n62": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n69": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n70": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n71": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n78": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n80": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n81": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n86": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n88": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n99": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n121": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n130": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n132": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n151": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+ },
+ "n44": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n47": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n50": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n53": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n56": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n79": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n83": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n84": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n150": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "57",
+   "no": "26",
+   "f": "2026-12-17"
+  },
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+ },
+ "n55": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
+  "notaS": "Aprobado en el Senado el 17-12-2026, 5:07 p. m."
+ },
+ "n125": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Aprobado en el Senado el 17-12-2026, 5:07 p. m."
  }
 }
