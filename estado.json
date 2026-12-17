@@ -15,10 +15,10 @@
    }
   ],
   "cam": {
-   "r": "Sin votar",
+   "r": "Aprobado con modificaciones",
    "si": "",
    "no": "",
-   "f": ""
+   "f": "2026-12-16"
   },
   "sen": {
    "r": "Sin votar",
@@ -26,7 +26,7 @@
    "no": "",
    "f": ""
   },
-  "nota": ""
+  "nota": "Aprobado con proposiciones avaladas, 16-12-2026."
  },
  "n17": {
   "props": [],
@@ -1144,5 +1144,38 @@
   },
   "sen": null,
   "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas."
+ },
+ "n8": {
+  "props": [],
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Aprobado con proposiciones avaladas, 16-12-2026."
+ },
+ "n11": {
+  "props": [],
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Aprobado con proposiciones avaladas, 16-12-2026."
+ },
+ "n14": {
+  "props": [],
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Aprobado como viene en la ponencia, 16-12-2026."
  }
 }
