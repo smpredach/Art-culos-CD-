@@ -21,12 +21,13 @@
    "f": "2026-12-16"
   },
   "sen": {
-   "r": "Sin votar",
+   "r": "Aprobado",
    "si": "",
    "no": "",
-   "f": ""
+   "f": "2026-12-17"
   },
-  "nota": "Aprobado con proposiciones avaladas, 16-12-2026."
+  "nota": "Aprobado con proposiciones avaladas, 16-12-2026.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n17": {
   "props": [],
@@ -113,7 +114,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
  },
  "n98": {
   "props": [
@@ -243,8 +250,14 @@
    }
   ],
   "cam": null,
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
  },
  "n34": {
   "props": [
@@ -263,8 +276,14 @@
    }
   ],
   "cam": null,
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n37": {
   "props": [
@@ -448,9 +467,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n6": {
   "props": [],
@@ -460,9 +485,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n10": {
   "props": [],
@@ -472,9 +503,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Requiere mayoría calificada."
  },
  "n27": {
   "props": [],
@@ -501,9 +538,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
  },
  "n92": {
   "props": [],
@@ -513,9 +556,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n93": {
   "props": [],
@@ -525,9 +574,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n94": {
   "props": [],
@@ -537,9 +592,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n95": {
   "props": [],
@@ -549,9 +610,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n102": {
   "props": [],
@@ -561,9 +628,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n103": {
   "props": [],
@@ -573,9 +646,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n104": {
   "props": [],
@@ -585,9 +664,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n105": {
   "props": [],
@@ -1080,8 +1165,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n5": {
   "props": [],
@@ -1091,8 +1182,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n12": {
   "props": [],
@@ -1113,8 +1210,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n15": {
   "props": [],
@@ -1124,8 +1227,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n25": {
   "props": [],
@@ -1135,8 +1244,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n9": {
   "props": [],
@@ -1179,8 +1294,14 @@
    "no": "45",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Aprobado con proposiciones avaladas, 16-12-2026."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Aprobado con proposiciones avaladas, 16-12-2026.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
  },
  "n11": {
   "props": [],
@@ -1201,8 +1322,14 @@
    "no": "45",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Aprobado como viene en la ponencia, 16-12-2026."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Aprobado como viene en la ponencia, 16-12-2026.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n29": {
   "props": [],
@@ -1213,14 +1340,26 @@
  "n30": {
   "props": [],
   "cam": null,
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n35": {
   "props": [],
   "cam": null,
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente.",
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n36": {
   "props": [],
@@ -1239,5 +1378,258 @@
   "cam": null,
   "sen": null,
   "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+ },
+ "n1": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n48": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n90": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n97": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n106": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n109": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n114": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n117": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n118": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n119": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n122": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n133": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n136": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n146": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n148": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n149": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n152": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n154": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n156": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n160": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+ },
+ "n101": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
+ },
+ "n137": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
+ },
+ "n140": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
  }
 }
