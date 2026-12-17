@@ -566,5 +566,27 @@
   },
   "sen": null,
   "nota": "Votado con las proposiciones avaladas. Se votó Sí."
+ },
+ "n18": {
+  "props": [],
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara."
+ },
+ "n19": {
+  "props": [],
+  "cam": {
+   "r": "Eliminado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-16"
+  },
+  "sen": null,
+  "nota": "Se aprobó la proposición de eliminación en la Plenaria de Cámara."
  }
 }
