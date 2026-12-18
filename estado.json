@@ -1284,168 +1284,258 @@
  },
  "n115": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 101 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 101 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n116": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 102 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 102 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n120": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 106 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 106 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n123": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 109 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 109 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n124": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 110 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 110 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n126": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 112 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 112 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n127": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 113 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 113 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n128": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 114 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 114 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n129": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 115 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 115 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n131": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 117 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 117 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n134": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 120 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 120 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n135": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 121 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 121 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n138": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 124 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 124 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n139": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 125 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 125 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n141": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 127 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 127 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n142": {
   "props": [
@@ -1462,25 +1552,37 @@
     "x": "Crea una comisión con MinHacienda, MinJusticia, la DIAN, consejeros de Estado, el ICDT, la FND y profesores, para redactar el Código de Procedimiento Tributario y el régimen sancionatorio, y estudiar un tribunal tributario y la conciliación. Se instala desde el 1 de marzo de 2027, la DIAN ejerce la secretaría técnica y sus miembros no reciben honorarios. Aprobado en la Plenaria del Senado; quedó como art. 150 del texto definitivo aprobado por la Plenaria del Senado."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 128 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 128 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n143": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 129 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 129 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n144": {
   "props": [
@@ -1497,14 +1599,20 @@
     "x": "Redefine las SEDPE y crea un licenciamiento escalonado en tres niveles: depósitos y pagos, ahorro e inversión, y crédito, con autorización de la Superintendencia Financiera, capital mínimo, encaje y seguro de depósitos. Ajusta las exenciones del GMF en los numerales 11 y 27 del art. 879 del Estatuto Tributario. Comprende los artículos de depósitos a término, operaciones reservadas, capital mínimo, patrimonio adecuado, encaje, régimen operativo, equiparación de requisitos, desembolsos de crédito, retiros y depósitos de bajo monto, y régimen de transición. Aprobado en la Plenaria del Senado; quedó como art. 152 del texto definitivo aprobado por la Plenaria del Senado."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 130 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 130 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n145": {
   "props": [
@@ -1513,34 +1621,46 @@
     "t": "Modificativa",
     "a": "Proposición avalada leída en la Plenaria de Cámara",
     "c": "Cámara",
-    "e": "Avalada",
+    "e": "Aprobada",
     "av": "Con aval",
     "f": "2026-12-18",
     "hg": false,
     "au": false,
     "ti": "Exención de GMF en traslados entre cuentas de un mismo titular, numeral 14 del art. 879 ET",
-    "x": "Modifica el numeral 14 del art. 879 del Estatuto Tributario: quedan exentos del 4x1000 los traslados entre cuentas corrientes, de ahorro, tarjetas prepago y cuentas de depósitos electrónicos de un mismo titular, incluidas las SEDPE, comisionistas y entidades vigiladas por las Superintendencias Financiera o de Economía Solidaria, y los traslados entre inversiones o portafolios a favor del mismo beneficiario, aunque estén en entidades distintas. Coincide con el art. 131 del texto definitivo del Senado. Leída en la Plenaria de Cámara el 18-12-2026; pendiente de votación."
+    "x": "Modifica el numeral 14 del art. 879 del Estatuto Tributario: quedan exentos del 4x1000 los traslados entre cuentas corrientes, de ahorro, tarjetas prepago y cuentas de depósitos electrónicos de un mismo titular, incluidas las SEDPE, comisionistas y entidades vigiladas por las Superintendencias Financiera o de Economía Solidaria, y los traslados entre inversiones o portafolios a favor del mismo beneficiario, aunque estén en entidades distintas. Coincide con el art. 131 del texto definitivo del Senado. Aprobada en la Plenaria de Cámara, 101 a 31, el 18-12-2026."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 131 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 131 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado con proposición avalada."
  },
  "n153": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 139 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 139 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n159": {
   "props": [],
@@ -2038,146 +2158,224 @@
  },
  "n114": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 100 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 100 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n117": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 103 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 103 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n118": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 104 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 104 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n119": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 105 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 105 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado con proposición avalada."
  },
  "n122": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 108 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 108 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n133": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 119 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 119 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n136": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 122 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 122 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n146": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 132 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 132 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n148": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 134 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 134 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n149": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 135 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 135 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n152": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 138 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 138 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n154": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 140 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 140 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n156": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 142 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 142 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n160": {
   "props": [],
@@ -2208,23 +2406,29 @@
     "t": "Modificativa",
     "a": "Proposición avalada leída en la Plenaria de Cámara",
     "c": "Cámara",
-    "e": "Avalada",
+    "e": "Aprobada",
     "av": "Con aval",
     "f": "2026-12-18",
     "hg": false,
     "au": false,
     "ti": "Sanción por no facturar: cálculo de la base por actividad económica y tamaño de empresa, parágrafo 1 del art. 652-1 ET",
-    "x": "Modifica el parágrafo 1 del art. 652-1 del Estatuto Tributario. La sanción es la mayor entre el 5 % de los ingresos netos del mes anterior y el 5 % de la mediana de los ingresos netos de la actividad CIIU principal. Para esa base, la DIAN calcula una medida representativa del ingreso neto mensual por actividad económica y tamaño empresarial; el tamaño se fija por ingresos anuales y sector según el art. 2 de la Ley 590 de 2000 y el Decreto 1074 de 2015, o las normas que los modifiquen, adicionen o sustituyan. El ingreso mensual es el anual declarado dividido entre 12, sin datos extremos. Grupos de al menos 30 contribuyentes; si no se alcanzan, se agrupa en el nivel CIIU superior, luego el sector y por último el tamaño, sin usar nunca la medida de un tamaño mayor al del sancionado. La DIAN publica cada año los datos y la sanción máxima por grupo. Es el mismo texto aprobado en el Senado, art. 123 del texto definitivo."
+    "x": "Modifica el parágrafo 1 del art. 652-1 del Estatuto Tributario. La sanción es la mayor entre el 5 % de los ingresos netos del mes anterior y el 5 % de la mediana de los ingresos netos de la actividad CIIU principal. Para esa base, la DIAN calcula una medida representativa del ingreso neto mensual por actividad económica y tamaño empresarial; el tamaño se fija por ingresos anuales y sector según el art. 2 de la Ley 590 de 2000 y el Decreto 1074 de 2015, o las normas que los modifiquen, adicionen o sustituyan. El ingreso mensual es el anual declarado dividido entre 12, sin datos extremos. Grupos de al menos 30 contribuyentes; si no se alcanzan, se agrupa en el nivel CIIU superior, luego el sector y por último el tamaño, sin usar nunca la medida de un tamaño mayor al del sancionado. La DIAN publica cada año los datos y la sanción máxima por grupo. Es el mismo texto aprobado en el Senado, art. 123 del texto definitivo. Aprobada en la Plenaria de Cámara, 101 a 31, el 18-12-2026."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "56",
    "no": "25",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Corresponde al art. 123 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Corresponde al art. 123 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado con proposición avalada."
  },
  "n140": {
   "props": [
@@ -2233,23 +2437,29 @@
     "t": "Aditiva",
     "a": "Proposición avalada leída en la Plenaria de Cámara",
     "c": "Cámara",
-    "e": "Avalada",
+    "e": "Aprobada",
     "av": "Con aval",
     "f": "2026-12-18",
     "hg": false,
     "au": false,
     "ti": "Garantías institucionales y laborales en la recuperación anticipada de cartera, art. 823-1 ET",
-    "x": "Agrega un parágrafo al nuevo art. 823-1 del Estatuto Tributario: los mecanismos de recuperación anticipada de cartera se aplican respetando los derechos laborales y de carrera de los servidores de la DIAN, la reserva de la información y la protección de datos personales. Es el mismo parágrafo que quedó en el art. 126 del texto definitivo del Senado. Leída en la Plenaria de Cámara el 18-12-2026; pendiente de votación."
+    "x": "Agrega un parágrafo al nuevo art. 823-1 del Estatuto Tributario: los mecanismos de recuperación anticipada de cartera se aplican respetando los derechos laborales y de carrera de los servidores de la DIAN, la reserva de la información y la protección de datos personales. Es el mismo parágrafo que quedó en el art. 126 del texto definitivo del Senado. Aprobada en la Plenaria de Cámara, 101 a 31, el 18-12-2026."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "56",
    "no": "25",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Corresponde al art. 126 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Corresponde al art. 126 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado con proposición avalada."
  },
  "n45": {
   "props": [],
@@ -2481,47 +2691,71 @@
     "x": "Parágrafo al art. 23 del Estatuto Tributario: la actividad principal de una plataforma es la oferta de ese contenido cuando supera el 50 % de sus ingresos brutos o se promociona principalmente para ello. Emisores de tarjetas, pasarelas de pago y recaudadores reportan a la DIAN con reserva. Aprobado en la Plenaria del Senado; quedó como art. 159 del texto definitivo aprobado por la Plenaria del Senado."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 107 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 107 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n130": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 116 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 116 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n132": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 118 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 118 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n151": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 137 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 137 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n44": {
   "props": [
@@ -2701,14 +2935,20 @@
  },
  "n150": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26. Corresponde al art. 136 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26. Corresponde al art. 136 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado con proposición avalada."
  },
  "n55": {
   "props": [
@@ -2767,14 +3007,20 @@
  },
  "n125": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Aprobado en el Senado el 17-12-2026, 5:07 p. m. Corresponde al art. 111 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en el Senado el 17-12-2026, 5:07 p. m. Corresponde al art. 111 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n46": {
   "props": [],
@@ -2895,25 +3141,37 @@
  },
  "n155": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "40",
    "no": "18",
    "f": "2026-12-17"
   },
-  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 141 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 141 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n157": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "40",
    "no": "18",
    "f": "2026-12-17"
   },
-  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 143 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 143 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n158": {
   "props": [
@@ -2955,14 +3213,20 @@
     "x": "Las entidades territoriales pueden adoptar los alivios de facilidades de pago y reducción de sanciones e intereses de la ley para sus tributos, sin reducir en ningún caso el capital de la deuda y con plazo máximo hasta el 31 de diciembre de 2027. Leída en la Plenaria de Cámara el 18-12-2026; pendiente de votación."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "101",
+   "no": "31",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "40",
    "no": "18",
    "f": "2026-12-17"
   },
-  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 144 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 144 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Votación de Cámara del 18-12-2026, 12:54 a 1:03 p. m.: aprobado como venía en la ponencia."
  },
  "n60": {
   "props": [
