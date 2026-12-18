@@ -38,12 +38,13 @@
    "f": "2026-12-16"
   },
   "sen": {
-   "r": "Sin votar",
+   "r": "Aprobado con modificaciones",
    "si": "",
    "no": "",
-   "f": ""
+   "f": "2026-12-17"
   },
-  "nota": "Votado con las proposiciones avaladas. Se votó Sí."
+  "nota": "Votado con las proposiciones avaladas. Se votó Sí.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n7": {
   "props": [],
@@ -597,9 +598,15 @@
    "no": "48",
    "f": "2026-12-16"
   },
-  "sen": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "npa": "Cámara",
-  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí."
+  "nota": "Votado en bloque, tal cual viene en la ponencia. El CD votó Sí.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n3": {
   "props": [],
@@ -860,8 +867,14 @@
    "no": "35",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votado con las proposiciones avaladas. Se votó Sí."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Votado con las proposiciones avaladas. Se votó Sí.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n147": {
   "props": [],
@@ -871,8 +884,14 @@
    "no": "35",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Aprobado como venía en la ponencia, 100 a 35, votación separada."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
+  "nota": "Aprobado como venía en la ponencia, 100 a 35, votación separada.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n18": {
   "props": [],
