@@ -2188,7 +2188,21 @@
   "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Corresponde al art. 87 del texto definitivo aprobado por la Plenaria del Senado."
  },
  "n137": {
-  "props": [],
+  "props": [
+   {
+    "id": "cam-dian137",
+    "t": "Modificativa",
+    "a": "Proposición avalada leída en la Plenaria de Cámara",
+    "c": "Cámara",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-18",
+    "hg": false,
+    "au": false,
+    "ti": "Sanción por no facturar: cálculo de la base por actividad económica y tamaño de empresa, parágrafo 1 del art. 652-1 ET",
+    "x": "Modifica el parágrafo 1 del art. 652-1 del Estatuto Tributario. La sanción es la mayor entre el 5 % de los ingresos netos del mes anterior y el 5 % de la mediana de los ingresos netos de la actividad CIIU principal. Para esa base, la DIAN calcula una medida representativa del ingreso neto mensual por actividad económica y tamaño empresarial; el tamaño se fija por ingresos anuales y sector según el art. 2 de la Ley 590 de 2000 y el Decreto 1074 de 2015, o las normas que los modifiquen, adicionen o sustituyan. El ingreso mensual es el anual declarado dividido entre 12, sin datos extremos. Grupos de al menos 30 contribuyentes; si no se alcanzan, se agrupa en el nivel CIIU superior, luego el sector y por último el tamaño, sin usar nunca la medida de un tamaño mayor al del sancionado. La DIAN publica cada año los datos y la sanción máxima por grupo. Es el mismo texto aprobado en el Senado, art. 123 del texto definitivo."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
