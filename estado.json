@@ -24,6 +24,18 @@
     "av": "Con aval",
     "f": "2026-12-16",
     "hg": false
+   },
+   {
+    "id": "sen-nuevo-16",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 16 de 17: límite a los descuentos del impuesto sobre vehículos",
+    "x": "El descuento por pronto pago no puede superar el 10 % del impuesto; los descuentos departamentales y de Bogotá para vehículos de combustibles fósiles deben eliminarse en un año y, si no, solo aplican los de la Ley 488 de 1998 y el pronto pago. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
    }
   ],
   "cam": {
@@ -231,6 +243,30 @@
     "av": "Con aval",
     "f": "2026-12-17",
     "hg": false
+   },
+   {
+    "id": "sen-nuevo-01",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 1 de 17: impuesto al consumo diferencial para bebidas paneleras y artesanales",
+    "x": "Mismo texto de la proposición de la Representante Hilda Gutiérrez: parágrafo 5 al art. 50 de la Ley 788 de 2002 con componente específico de $55 por grado alcoholimétrico en 750 cc y ad valorem del 5 %, reajuste desde 2028 como las demás tarifas y reglamentación de MinSalud e INVIMA en seis meses. Agrega que el recaudo con estas tarifas se destina en su totalidad al aseguramiento en salud y se gira a la ADRES. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   },
+   {
+    "id": "sen-nuevo-02",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 2 de 17: biche y bebidas ancestrales étnicas",
+    "x": "Excluye de IVA el biche y sus derivados de la Ley 2158 de 2021 y las bebidas ancestrales de comunidades negras, afrocolombianas, raizales, palenqueras e indígenas con registro INVIMA artesanal étnico. El impuesto al consumo se liquida con $100 por grado en 750 cc, reajustable, y 15 % ad valorem. En departamentos con monopolio, la participación no puede superar esas tarifas. Solo aplica a los titulares del registro artesanal étnico. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
    }
   ],
   "cam": {
@@ -529,6 +565,30 @@
     "a": "HR Ana Ligia Mora",
     "ti": "Biocombustibles y SAF no sujetos al impuesto al carbono",
     "x": "Modifica el inciso primero y el parágrafo 3 del art. 222 de la Ley 1819 de 2016: el alcohol carburante para mezcla con gasolina, el biocombustible de origen vegetal, animal o de residuos sólidos urbanos para mezcla con ACPM y el combustible sostenible de aviación SAF no están sujetos al impuesto nacional al carbono. Aprobada."
+   },
+   {
+    "id": "sen-nuevo-05",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 5 de 17: impuesto al carbono sobre bienes con emisiones incorporadas",
+    "x": "Nuevo art. 221-1 de la Ley 1819 de 2016: grava las emisiones incorporadas en bienes intensivos en carbono, importados o nacionales, como cemento, hierro, acero, aluminio, fertilizantes, vidrio, plásticos, cal, yeso, cerámica y pinturas, y bienes competidores de la producción nacional de los capítulos 25 a 96 del arancel. Se causa en la importación o en la primera venta del fabricante. Excluye exportaciones y volúmenes de hasta 50 toneladas al año. En 2027 solo se reportan emisiones. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   },
+   {
+    "id": "sen-nuevo-06",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 6 de 17: base gravable y tarifa del impuesto sobre emisiones incorporadas",
+    "x": "La base son las toneladas de CO2 equivalente incorporadas, con valores reales verificados o valores por defecto de MinAmbiente. La tarifa es la del art. 222 multiplicada por un factor de participación del país de origen en las emisiones mundiales, entre 0,50 y 10,00. Permite descuentos y el recaudo sigue la destinación del art. 223. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
    }
   ],
   "cam": {
@@ -789,7 +849,20 @@
   "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n95": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-03",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 3 de 17: régimen de transición de avalúos catastrales",
+    "x": "Suspende la actualización y el reajuste de avalúos por metodologías de reducción del rezago catastral hasta que un nuevo Plan Nacional de Desarrollo fije criterios y el IGAC expida nuevas metodologías. Lo liquidado y pagado en 2025 y 2026 queda consolidado, sin devoluciones. Desde 2027, el predial de esos predios no puede subir más que el IPC. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": {
    "r": "Aprobado",
    "si": "109",
@@ -909,6 +982,30 @@
     "av": "Con aval",
     "f": "2026-12-16",
     "hg": false
+   },
+   {
+    "id": "sen-nuevo-11",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 11 de 17: topes a la remuneración en la rama ejecutiva nacional",
+    "x": "Nuevo art. 4A de la Ley 4 de 1992: el Gobierno puede, por decreto, unificar escalas y fijar límites a la remuneración mensual de los empleados públicos de la rama ejecutiva nacional, incluidas empresas industriales y comerciales del Estado, sin afectar derechos adquiridos. Quien gane por encima del tope conserva su salario nominal sin incrementos. Permite excepciones para alta especialización técnica. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   },
+   {
+    "id": "sen-nuevo-12",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 12 de 17: puesta en marcha de la Oficina de Asistencia Técnica Presupuestal del Congreso",
+    "x": "Modifica los parágrafos de los arts. 18 y 19 de la Ley 1985 de 2019: la oficina queda adscrita al Senado, con partida propia; concurso para su director en seis meses y financiación en 2027 con el presupuesto de la sección del Congreso. Agrega un parágrafo al art. 16: sus gastos de personal no se computan para el recorte. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
    }
   ],
   "cam": {
@@ -1339,7 +1436,20 @@
   "notaS": "Aprobado en bloque en la Plenaria de Senado."
  },
  "n142": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-08",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 8 de 17: comisión redactora del Código de Procedimiento Tributario",
+    "x": "Crea una comisión con MinHacienda, MinJusticia, la DIAN, consejeros de Estado, el ICDT, la FND y profesores, para redactar el Código de Procedimiento Tributario y el régimen sancionatorio, y estudiar un tribunal tributario y la conciliación. Se instala desde el 1 de marzo de 2027, la DIAN ejerce la secretaría técnica y sus miembros no reciben honorarios. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado",
@@ -1361,7 +1471,20 @@
   "notaS": "Aprobado en bloque en la Plenaria de Senado."
  },
  "n144": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-09",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 9 de 17: sociedades especializadas en depósitos y pagos electrónicos",
+    "x": "Redefine las SEDPE y crea un licenciamiento escalonado en tres niveles: depósitos y pagos, ahorro e inversión, y crédito, con autorización de la Superintendencia Financiera, capital mínimo, encaje y seguro de depósitos. Ajusta las exenciones del GMF en los numerales 11 y 27 del art. 879 del Estatuto Tributario. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado",
@@ -2253,7 +2376,20 @@
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
  },
  "n121": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-13",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 13 de 17: plataformas cuya actividad principal es cierto contenido",
+    "x": "Parágrafo al art. 23 del Estatuto Tributario: la actividad principal de una plataforma es la oferta de ese contenido cuando supera el 50 % de sus ingresos brutos o se promociona principalmente para ello. Emisores de tarjetas, pasarelas de pago y recaudadores reportan a la DIAN con reserva. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado",
@@ -2310,6 +2446,18 @@
     "ti": "Cigarrillos y tabaco: tarifa mínima de $11.200 por cajetilla desde 2028",
     "x": "Modifica el artículo 211 de la Ley 223 de 1995. Mantiene la tarifa de $9.500 por cajetilla de veinte unidades que trae la ponencia y agrega que, a partir de 2028, esa tarifa no podrá ser inferior a $11.200. En los numerales 2 a 5, de tabaco calentado, picadura, vapeadores y productos de nicotina oral, conserva las tarifas de la ponencia. Se aprobó en la Plenaria de Cámara el 17-12-2026 sin aval del Gobierno. Resumen hecho con la primera página de la proposición.",
     "tx": "PROPOSICIÓN DE MODIFICACIÓN\n\nModifíquese el artículo 44 del texto propuesto para segundo debate del Proyecto de Ley No. 477 de 2026 Cámara – 328 de 2026 Senado, así:\n\n[...]\n\n1. Para los cigarrillos, tabaco elaborado, cigarros, cigarritos la tarifa será de $9.500 por cada cajetilla de veinte (20) unidades o proporcionalmente a su contenido. [adicionado: A partir del año 2028, esta tarifa no podrá ser inferior a $11.200.]\n\n[...]"
+   },
+   {
+    "id": "sen-nuevo-17",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 17 de 17: tarifas ad valorem del impuesto a cigarrillos, tabaco y vapeadores",
+    "x": "Desde mayo de 2027 modifica el art. 6 de la Ley 1393 de 2010: 12 % para cigarrillos y tabaco elaborado, 20 % para tabaco calentado, 10 % para picadura, rapé y chimú, 20 % para líquidos de vapeadores y 20 % para nicotina oral y productos transdérmicos. La lectura quedó cortada. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
    }
   ],
   "cam": {
@@ -2345,7 +2493,32 @@
   "nota": "Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n50": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-14",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 14 de 17: exención de IVA para reposición de vehículos de pasajeros y carga",
+    "x": "Exención de IVA con devolución para vehículos nuevos de transporte público de pasajeros y de carga de más de 10.500 kg comprados por pequeños transportadores, propietarios de hasta dos vehículos, para reponer uno o dos previa desintegración total. Vigencia de cinco años, certificado CREI del Ministerio de Transporte y permanencia del vehículo en el servicio por cinco años. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   },
+   {
+    "id": "sen-nuevo-15",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 15 de 17: exclusión de IVA para equipos de control ambiental y residuos",
+    "x": "Adiciona el numeral 12 al art. 424 del Estatuto Tributario: excluye los equipos para sistemas de control y monitoreo ambiental y para tratamiento y aprovechamiento de residuos sólidos y de construcción, con acreditación ante la autoridad ambiental. Transición: las certificaciones del numeral 7 conservan efectos hasta el 31 de diciembre de 2028. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": {
    "r": "Aprobado con modificaciones",
    "si": "86",
@@ -2472,6 +2645,18 @@
     "a": "HR John Alexander Molina",
     "ti": "Hotelería y turismo excluidos de IVA en zonas de régimen aduanero especial",
     "x": "Modifica los literales y numerales 5, 10 y 26, literal b, del art. 476 del Estatuto Tributario: quedan excluidos de IVA los servicios de hotelería y turismo prestados en los municipios de las zonas de régimen aduanero especial de Inírida, Puerto Carreño, La Primavera, Cumaribo y Barrancominas. Aprobada en votación separada del art. 55."
+   },
+   {
+    "id": "sen-nuevo-04",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 4 de 17: IVA del 5 % para la nube y el software",
+    "x": "Adiciona numerales al art. 468-3 del Estatuto Tributario: tarifa del 5 % para licencias de software para el desarrollo comercial de contenidos digitales y para páginas web, servidores, hosting y computación en la nube, salvo servicios educativos que siguen excluidos. Parágrafo transitorio: la derogatoria de los numerales 20 y 21 del art. 476 del Estatuto Tributario surte efecto desde el 1 de enero de 2028. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
    }
   ],
   "cam": {
@@ -2634,7 +2819,20 @@
   "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
  },
  "n158": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-10",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 10 de 17: alivios tributarios para las entidades territoriales",
+    "x": "Dos textos leídos sobre lo mismo: asambleas y concejos pueden adoptar para sus impuestos, tasas y contribuciones las facilidades de pago y reducciones de sanciones e intereses de la ley, sin reducir el capital, con plazo hasta el 31 de diciembre de 2027 y análisis de impacto fiscal según la Ley 819 de 2003. En multas de tránsito solo se reducen intereses, sin tocar las destinaciones de la Ley 769 de 2002. Posible duplicado entre los dos textos leídos. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado",
@@ -2645,7 +2843,20 @@
   "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
  },
  "n60": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-07",
+    "t": "Artículo nuevo",
+    "a": "Proposición avalada leída en la Plenaria del Senado",
+    "c": "Senado",
+    "e": "Avalada",
+    "av": "Con aval",
+    "f": "2026-12-17",
+    "hg": false,
+    "ti": "Artículo nuevo 7 de 17: deducción por dependientes de 36 UVT",
+    "x": "Modifica el inciso segundo del numeral 3 del art. 336 del Estatuto Tributario: el trabajador puede deducir, además del límite general, 36 UVT por dependiente hasta un máximo de cuatro dependientes. Leído en el bloque de 17 artículos nuevos con aval del Senado, 17-12-2026; votación en curso."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
