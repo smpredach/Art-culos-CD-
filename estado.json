@@ -1927,7 +1927,20 @@
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
  },
  "n44": {
-  "props": [],
+  "props": [
+   {
+    "id": "cam-kathy44",
+    "a": "Kathy",
+    "c": "Cámara",
+    "hg": false,
+    "e": "Aprobada",
+    "av": "Sin aval",
+    "f": "2026-12-17",
+    "t": "Modificativa",
+    "ti": "Modificación del artículo 44, tarifas a cigarrillos, tabaco y vapeadores",
+    "x": "Proposición no avalada. La Plenaria de Cámara la aprobó el 17-12-2026."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
@@ -1935,7 +1948,8 @@
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26.",
+  "nota": "Plenaria de Cámara, 17-12-2026: aprobada la proposición modificativa no avalada de Kathy a este artículo."
  },
  "n47": {
   "props": [],
