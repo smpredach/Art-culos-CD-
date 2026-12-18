@@ -2237,15 +2237,20 @@
     "hg": false,
     "f": "2026-12-17",
     "av": "Con aval",
-    "e": "Avalada",
+    "e": "Aprobada",
     "id": "cam-molina55",
     "t": "Modificativa",
     "a": "HR John Alexander Molina",
     "ti": "Hotelería y turismo excluidos de IVA en zonas de régimen aduanero especial",
-    "x": "Modifica los literales y numerales 5, 10 y 26, literal b, del art. 476 del Estatuto Tributario: quedan excluidos de IVA los servicios de hotelería y turismo prestados en los municipios de las zonas de régimen aduanero especial de Inírida, Puerto Carreño, La Primavera, Cumaribo y Barrancominas. Fue leída como avalada, pero el ponente sacó el art. 55 del bloque y quedó pendiente de votación."
+    "x": "Modifica los literales y numerales 5, 10 y 26, literal b, del art. 476 del Estatuto Tributario: quedan excluidos de IVA los servicios de hotelería y turismo prestados en los municipios de las zonas de régimen aduanero especial de Inírida, Puerto Carreño, La Primavera, Cumaribo y Barrancominas. Aprobada en votación separada del art. 55."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "",
@@ -2253,7 +2258,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Senado, 17-12-2026, 5:57 p. m.: se aprobó por unanimidad la eliminación del numeral 18 del artículo; no se eliminó el artículo completo.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Plenaria de Cámara, 17-12-2026: aprobada, sin aval del Gobierno, la proposición aditiva de Alejandra Abásolo sobre IVA de vuelos en departamentos fronterizos."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Plenaria de Cámara, 17-12-2026: aprobada, sin aval del Gobierno, la proposición aditiva de Alejandra Abásolo sobre IVA de vuelos en departamentos fronterizos. Cámara, 17-12-2026: aprobado con las proposiciones avaladas y aditivas."
  },
  "n125": {
   "props": [],
