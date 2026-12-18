@@ -2041,7 +2041,21 @@
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
  },
  "n55": {
-  "props": [],
+  "props": [
+   {
+    "id": "cam-abasolo55",
+    "a": "HR Alejandra Gabriela Abásolo Gómez, Representante a la Cámara por Nariño",
+    "c": "Cámara",
+    "hg": false,
+    "e": "Aprobada",
+    "av": "Sin aval",
+    "f": "2026-12-17",
+    "t": "Aditiva",
+    "ti": "Sin IVA los tiquetes aéreos nacionales de los departamentos fronterizos, 2027 a 2030",
+    "x": "Modifica el numeral 10 del artículo 476 del Estatuto Tributario. Excluye de IVA, entre el 1 de enero de 2027 y el 31 de diciembre de 2030, el transporte aéreo nacional de pasajeros con origen o destino en aeropuertos de los departamentos fronterizos definidos en el literal d) del artículo 2 de la Ley 2135 de 2021. El Gobierno tendría tres meses para reglamentarlo. No cubre transporte internacional ni carga. Se aprobó en la Plenaria de Cámara el 17-12-2026 sin aval del Gobierno.",
+    "tx": "PROPOSICIÓN ADITIVA\n\nAdiciónese y modifíquese el numeral 10 al artículo 55 del Proyecto de Ley 477 de 2026 Cámara – 328 de 2026 Senado, el cual quedará así:\n\n[...]\n\n10. El transporte aéreo nacional de pasajeros con destino o procedencia de rutas nacionales donde no exista transporte terrestre organizado. Esta exclusión también aplica para el transporte aéreo turístico con destino o procedencia al departamento de La Guajira y los municipios de Nuquí, en el departamento de Chocó, Mompox en el departamento de Bolívar, Tolú, en el departamento de Sucre, Miraflores en el departamento del Guaviare y Puerto Carreño en el departamento del Vichada. [adicionado: Así mismo, entre el 1 de enero de 2027 y el 31 de diciembre de 2030, el transporte aéreo nacional de pasajeros con origen o destino en aeropuertos ubicados en los departamentos fronterizos definidos en el literal d) del artículo 2 de la Ley 2135 de 2021. El Gobierno nacional reglamentará la materia dentro de los tres (3) meses siguientes a la entrada en vigencia de la presente ley.]\n\n[...]"
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
@@ -2050,7 +2064,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Senado, 17-12-2026, 5:57 p. m.: se aprobó por unanimidad la eliminación del numeral 18 del artículo; no se eliminó el artículo completo.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Plenaria de Cámara, 17-12-2026: aprobada, sin aval del Gobierno, la proposición aditiva de Alejandra Abásolo sobre IVA de vuelos en departamentos fronterizos."
  },
  "n125": {
   "props": [],
