@@ -1890,7 +1890,20 @@
   "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n1": {
-  "props": [],
+  "props": [
+   {
+    "id": "sen-nuevo-camaras",
+    "t": "Artículo nuevo",
+    "a": "Coordinadores ponentes de los diferentes partidos; lo presentaron los senadores Juan Caicedo y Juan Carlos Garcés",
+    "c": "Senado",
+    "e": "Aprobada",
+    "av": "No requiere aval",
+    "f": "2026-12-18",
+    "hg": false,
+    "ti": "Artículo nuevo: descuento del 12 % en las tarifas de las cámaras de comercio para micro y pequeñas empresas",
+    "x": "Las micro y pequeñas empresas clasificadas según el art. 2 de la Ley 590 de 2000 tienen un descuento del 12 % sobre las tarifas que fija el Gobierno, en desarrollo del art. 124 de la Ley 6 de 1992 y del parágrafo 3 del art. 6 de la Ley 1150 de 2007, por: la matrícula mercantil y su renovación, incluidos establecimientos, sucursales y agencias; la inscripción de actos, libros y documentos en el registro mercantil; los certificados del registro mercantil; y la inscripción, renovación y actualización en el registro único de proponentes. No es acumulable con otros beneficios tarifarios para los mismos conceptos; se aplica el más favorable. Aprobado en la Plenaria del Senado el 18-12-2026, votación nominal, 61 por el Sí y ninguno por el No."
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado",
