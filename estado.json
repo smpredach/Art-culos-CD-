@@ -818,36 +818,54 @@
  },
  "n41": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "84",
+   "no": "48",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Votación 22, 17-12-2026, 7:14 a 7:18 p. m.: aprobada la proposición de eliminación avalada, 84 por el Sí y 48 por el No."
  },
  "n42": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "84",
+   "no": "48",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Votación 22, 17-12-2026, 7:14 a 7:18 p. m.: aprobada la proposición de eliminación avalada, 84 por el Sí y 48 por el No."
  },
  "n43": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Eliminado",
+   "si": "84",
+   "no": "48",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Eliminado",
    "si": "",
    "no": "",
    "f": "2026-12-16"
   },
-  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado."
+  "notaS": "Se aprobó la proposición de eliminación con aval en la Plenaria de Senado.",
+  "nota": "Votación 22, 17-12-2026, 7:14 a 7:18 p. m.: aprobada la proposición de eliminación avalada, 84 por el Sí y 48 por el No."
  },
  "n24": {
   "props": [],
