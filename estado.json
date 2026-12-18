@@ -284,7 +284,7 @@
    "f": "2026-12-17"
   },
   "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado con proposiciones avaladas, 107 a 44.",
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado con proposición avalada. Requiere conciliación: las modificaciones de Senado y Cámara son distintas, según el corte de las 7:25 p. m."
  },
  "n34": {
   "props": [
@@ -1411,13 +1411,13 @@
    "f": "2026-12-17"
   },
   "sen": {
-   "r": "Aprobado",
+   "r": "Aprobado con modificaciones",
    "si": "56",
    "no": "25",
    "f": "2026-12-17"
   },
   "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado con proposiciones avaladas, 107 a 44.",
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia."
+  "notaS": "Plenaria de Senado, 17-12-2026: aprobado con modificaciones, según el corte de las 7:25 p. m."
  },
  "n35": {
   "props": [],
@@ -1762,12 +1762,12 @@
   "props": [],
   "cam": null,
   "sen": {
-   "r": "Aprobado",
+   "r": "Aprobado con modificaciones",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+  "notaS": "Plenaria de Senado, 17-12-2026, 7:15 p. m.: aprobado con modificaciones, 57 a 26."
  },
  "n62": {
   "props": [],
@@ -2034,7 +2034,7 @@
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Senado, 17-12-2026: se aprobó la eliminación del numeral 18 del artículo; no se eliminó el artículo completo.",
+  "notaS": "Senado, 17-12-2026, 5:57 p. m.: se aprobó por unanimidad la eliminación del numeral 18 del artículo; no se eliminó el artículo completo.",
   "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
  },
  "n125": {
