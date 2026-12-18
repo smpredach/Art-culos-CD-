@@ -1759,7 +1759,21 @@
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
  },
  "n54": {
-  "props": [],
+  "props": [
+   {
+    "id": "cam-bedoya54",
+    "a": "HR Jesús Armando Bedoya, Representante a la Cámara",
+    "c": "Cámara",
+    "hg": false,
+    "e": "Aprobada",
+    "f": "2026-12-17",
+    "t": "Modificativa",
+    "ti": "IVA de servicios turísticos a residentes en el exterior: quita el límite a la vigencia 2027",
+    "co": "Jhon Jairo Berrío, Arledy Alvarado, Ana Mora, Édgar Tobar o Tovar, Manuel Correa, Nelly Patricia Mosquera, Gregorio y otras firmas manuscritas de lectura incierta",
+    "x": "Modifica el numeral 5 que el artículo 54 adiciona al artículo 468-3 del Estatuto Tributario. Elimina la expresión \"Únicamente durante la vigencia 2027\", de modo que la tarifa para los servicios turísticos prestados a residentes en el exterior y utilizados en Colombia deja de estar limitada a ese año. Cubre los paquetes vendidos por agencias operadoras u hoteles inscritos en el Registro Nacional de Turismo. Radicada y aprobada en la Plenaria de Cámara el 17-12-2026.",
+    "tx": "PROPOSICIÓN MODIFICATIVA\n\nModifíquese el artículo 54 del Proyecto de Ley No. 477 de 2026 Cámara, el cual quedará así:\n\n\"Artículo 54. Adiciónese el numeral 5 al artículo 468-3 del Estatuto Tributario, el cual quedará así:\n\n5. [tachado: Únicamente durante la vigencia 2027, los] Los servicios turísticos prestados a residentes en el exterior que sean utilizados en territorio colombiano, originados en paquetes vendidos por agencias operadoras u hoteles inscritos en el Registro Nacional de Turismo, según las funciones asignadas, de acuerdo con lo establecido en la Ley 300 de 1996. En el caso de los servicios hoteleros la tarifa rige independientemente de que el responsable del pago sea el huésped no residente en Colombia o la agencia de viaje.\n\nDe igual forma, los paquetes turísticos vendidos por hoteles inscritos en el Registro Nacional de Turismo a las agencias operadoras, siempre que los servicios turísticos hayan de ser utilizados en el territorio nacional por residentes en el exterior.\""
+   }
+  ],
   "cam": null,
   "sen": {
    "r": "Aprobado con modificaciones",
@@ -1767,7 +1781,8 @@
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Plenaria de Senado, 17-12-2026, 7:15 p. m.: aprobado con modificaciones, 57 a 26."
+  "notaS": "Plenaria de Senado, 17-12-2026, 7:15 p. m.: aprobado con modificaciones, 57 a 26.",
+  "nota": "Plenaria de Cámara, 17-12-2026: aprobada la proposición modificativa de Jesús Armando Bedoya a este artículo."
  },
  "n62": {
   "props": [],
