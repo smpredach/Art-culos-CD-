@@ -77,7 +77,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n73": {
   "props": [
@@ -152,7 +158,13 @@
    }
   ],
   "cam": null,
-  "sen": null
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n40": {
   "props": [
@@ -246,8 +258,14 @@
    "no": "",
    "f": "2026-12-17"
   },
-  "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n75": {
   "props": [
@@ -481,8 +499,14 @@
    "no": "",
    "f": "2026-12-17"
   },
-  "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n20": {
   "props": [
@@ -1353,8 +1377,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado como viene en la ponencia.",
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
  },
  "n13": {
   "props": [],
@@ -1415,8 +1445,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n26": {
   "props": [],
@@ -1426,8 +1462,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n28": {
   "props": [],
@@ -1437,8 +1479,14 @@
    "no": "37",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 15, 16-12-2026, 11:16 a 11:18 p. m.: aprobado con proposiciones avaladas.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n8": {
   "props": [],
@@ -1465,8 +1513,14 @@
    "no": "45",
    "f": "2026-12-16"
   },
-  "sen": null,
-  "nota": "Aprobado con proposiciones avaladas, 16-12-2026."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Aprobado con proposiciones avaladas, 16-12-2026.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n14": {
   "props": [],
@@ -1544,20 +1598,38 @@
    "no": "44",
    "f": "2026-12-17"
   },
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado como viene en la ponencia, 107 a 44."
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Votación 20, 17-12-2026, 1:59 a 2:17 p. m.: aprobado como viene en la ponencia, 107 a 44.",
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
  },
  "n112": {
   "props": [],
   "cam": null,
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n113": {
   "props": [],
   "cam": null,
-  "sen": null,
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n1": {
   "props": [],
@@ -2279,8 +2351,14 @@
    "no": "",
    "f": "2026-12-17"
   },
-  "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas.",
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  },
  "n66": {
   "props": [],
@@ -2290,7 +2368,167 @@
    "no": "",
    "f": "2026-12-17"
   },
-  "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia.",
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n58": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n59": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n61": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n63": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n65": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n89": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n100": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n155": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n157": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n158": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18."
+ },
+ "n60": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
+ },
+ "n64": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
+ },
+ "n76": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
+ },
+ "n77": {
+  "props": [],
+  "cam": null,
+  "sen": {
+   "r": "Aprobado con modificaciones",
+   "si": "40",
+   "no": "18",
+   "f": "2026-12-17"
+  },
+  "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18."
  }
 }
