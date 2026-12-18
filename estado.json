@@ -94,7 +94,12 @@
     "co": "Cristian M. Garcés Aljure, senador; Arledy A., Centro Democrático; Miguel Ángel Pinto R.; Esteban Quintero C.; Julia Corre…; …Hidalgo Montoya, Centro Democrático; Melissa Orrego; y otras seis firmas no legibles"
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
@@ -102,7 +107,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n96": {
   "props": [
@@ -166,7 +171,12 @@
     "au": true
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
@@ -174,7 +184,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n68": {
   "props": [
@@ -194,9 +204,14 @@
     "au": true
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n75": {
   "props": [
@@ -214,7 +229,12 @@
     "au": true
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
@@ -222,7 +242,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n32": {
   "props": [
@@ -395,9 +415,14 @@
     "tx": "PROPOSICIÓN MODIFICATORIA\n\nModifíquese el artículo 67 del Proyecto de Ley 477 de 2026 Cámara - 328 de 2026 Senado \"Por la cual se expide la Ley de Rescate Económico, con el propósito de estabilizar las finanzas públicas, reducir el gasto y generar crecimiento económico en un marco de equidad, eficiencia y progresividad, y se dictan otras disposiciones\" el cual quedará así:\n\nArtículo 67. Modifíquense el inciso primero del artículo 222 de la Ley 1819 de 2016, el cual quedará así:\n\nArtículo 222. Base Gravable y Tarifa. El impuesto nacional al carbono tendrá una tarifa específica considerando el factor de emisión de gases de efecto invernadero (GEI) para cada combustible determinado, expresado en unidad de peso (kilogramo de CO2eq) por unidad energética (terajulios), de acuerdo con el volumen o peso del combustible. La tarifa corresponderá a [tachado: 0,97] 0,65 UVT por tonelada de carbono equivalente (CO2eq) para el año 2027, [tachado: 1,27] 0,75 UVT para 2028 y [tachado: 1,57] 0,85 UVT para 2029 y [tachado: 1,87] 1 UVT para 2030 en adelante. Los valores de la tarifa por unidad de combustible serán los siguientes:\n\n[Se tacha la tabla de la ponencia, en UVT para 2027, 2028, 2029 y 2030 en adelante:\nCarbón, tonelada: 2,8232 · 3,6963 · 4,5695 · 5,4427\nFuel oil, galón: 0,0143 · 0,0187 · 0,0231 · 0,0276\nACPM, galón: 0,0127 · 0,0166 · 0,0206 · 0,0245\nJet fuel, galón: 0,0124 · 0,0163 · 0,0201 · 0,0240\nKerosene, galón: 0,0121 · 0,0158 · 0,0195 · 0,0232\nGasolina, galón: 0,0110 · 0,0144 · 0,0178 · 0,0212\nGas licuado de petróleo, galón: 0,0081 · 0,0107 · 0,0132 · 0,0157\nGas natural, metro cúbico: 0,0019 · 0,0025 · 0,0031 · 0,0037]\n\nTabla propuesta, en UVT para 2027, 2028, 2029 y 2030 en adelante:\nCarbón, tonelada: 1,6556 · 1,9103 · 2,1650 · 2,5471\nFuel oil, galón: 0,0075 · 0,0087 · 0,0099 · 0,0116\nACPM, galón: 0,0061 · 0,0070 · 0,0079 · 0,0093\nJet fuel, galón: 0,0064 · 0,0074 · 0,0084 · 0,0099\nKerosene, galón: 0,0062 · 0,0072 · 0,0082 · 0,0096\nGasolina, galón: 0,0054 · 0,0062 · 0,0070 · 0,0082\nGas licuado de petróleo, galón: 0,0042 · 0,0049 · 0,0056 · 0,0065\nGas natural, metro cúbico: 0,0011 · 0,0013 · 0,0015 · 0,001… [cifra cortada en la foto]\n\nCordialmente,\n\n[Firmas manuscritas: John Jairo Berrío, Edgar Tobón o Tovar, M. Durgues, Ana Ligia Mora, Jesús S. y otras de lectura incierta]"
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n20": {
   "props": [
@@ -880,7 +905,12 @@
  },
  "n57": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
@@ -888,11 +918,16 @@
    "f": "2026-12-16"
   },
   "notaS": "Aprobado en bloque en la Plenaria de Senado.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n72": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
@@ -900,11 +935,16 @@
    "f": "2026-12-16"
   },
   "notaS": "Aprobado en bloque en la Plenaria de Senado.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n74": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
@@ -912,7 +952,7 @@
    "f": "2026-12-16"
   },
   "notaS": "Aprobado en bloque en la Plenaria de Senado.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n82": {
   "props": [],
@@ -1472,7 +1512,12 @@
  },
  "n48": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
@@ -1480,7 +1525,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n90": {
   "props": [],
@@ -1715,7 +1760,12 @@
  },
  "n45": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
@@ -1723,18 +1773,24 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n49": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26.",
+  "nota": "Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n51": {
   "props": [],
@@ -1797,7 +1853,12 @@
  },
  "n69": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
@@ -1805,11 +1866,16 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n70": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
@@ -1817,11 +1883,16 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n71": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
@@ -1829,7 +1900,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26.",
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  },
  "n78": {
   "props": [],
@@ -1969,25 +2040,37 @@
  },
  "n47": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26.",
+  "nota": "Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n50": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26.",
+  "nota": "Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n53": {
   "props": [],
@@ -2002,14 +2085,20 @@
  },
  "n56": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26.",
+  "nota": "Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n79": {
   "props": [],
@@ -2094,14 +2183,24 @@
  },
  "n46": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado con proposiciones avaladas."
  },
  "n66": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-17"
+  },
   "sen": null,
-  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente."
+  "nota": "Votación 21, 17-12-2026, 7:06 a 7:09 p. m.: negadas las proposiciones de eliminación no avaladas, 88 por el No y 40 por el Sí. El artículo sigue pendiente. Cámara, 17-12-2026: aprobado como viene en la ponencia."
  }
 }
