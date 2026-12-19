@@ -1712,14 +1712,20 @@
  },
  "n159": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
    "no": "32",
    "f": "2026-12-16"
   },
-  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 145 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 145 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n4": {
   "props": [],
@@ -2120,14 +2126,20 @@
     "x": "Las micro y pequeñas empresas clasificadas según el art. 2 de la Ley 590 de 2000 tienen un descuento del 12 % sobre las tarifas que fija el Gobierno, en desarrollo del art. 124 de la Ley 6 de 1992 y del parágrafo 3 del art. 6 de la Ley 1150 de 2007, por: la matrícula mercantil y su renovación, incluidos establecimientos, sucursales y agencias; la inscripción de actos, libros y documentos en el registro mercantil; los certificados del registro mercantil; y la inscripción, renovación y actualización en el registro único de proponentes. No es acumulable con otros beneficios tarifarios para los mismos conceptos; se aplica el más favorable. Aprobado en la Plenaria del Senado el 18-12-2026, votación nominal, 61 por el Sí y ninguno por el No. Quedó como art. 162 del texto definitivo aprobado por la Plenaria del Senado."
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 1 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 1 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n48": {
   "props": [],
@@ -2437,14 +2449,20 @@
  },
  "n160": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-17"
   },
-  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 146 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Cuarto bloque del Senado, 17-12-2026: aprobado como viene en la ponencia. Corresponde al art. 146 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n101": {
   "props": [],
@@ -3489,13 +3507,19 @@
  },
  "n161": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "",
    "no": "",
    "f": "2026-12-18"
   },
-  "notaS": "Corresponde al art. 163 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Corresponde al art. 163 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Cámara, 18-12-2026: aprobado con proposiciones avaladas."
  }
 }
