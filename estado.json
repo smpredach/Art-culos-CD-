@@ -108,13 +108,18 @@
     "ti": "Cotización a salud: 4 % hasta 4 salarios mínimos",
     "x": "Quien gana hasta 4 salarios mínimos sigue cotizando 4 % a salud; la ponencia subía la cotización desde 2 salarios. El recaudo baja de $5,3 a unos $4,8 billones. Cámara: por votar. Senado: aprobado 40 a 18. Según Vigila tu Voto.",
     "c": "Ambas",
-    "e": "Avalada",
+    "e": "Aprobada",
     "av": "Con aval",
     "f": "2026-12-17",
     "hg": false
    }
   ],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "40",
@@ -122,7 +127,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18. Corresponde al art. 25 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado con proposición avalada."
  },
  "n73": {
   "props": [
@@ -1157,7 +1162,12 @@
  },
  "n24": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "58",
@@ -1165,7 +1175,7 @@
    "f": "2026-12-16"
   },
   "notaS": "Aprobado en bloque en la Plenaria de Senado. Corresponde al art. 19 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n57": {
   "props": [],
@@ -2063,26 +2073,36 @@
  },
  "n112": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "40",
    "no": "18",
    "f": "2026-12-17"
   },
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación.",
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado con proposición avalada.",
   "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18. Corresponde al art. 98 del texto definitivo aprobado por la Plenaria del Senado."
  },
  "n113": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "40",
    "no": "18",
    "f": "2026-12-17"
   },
-  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación.",
+  "nota": "Votación 19, 17-12-2026, 1:19 p. m.: negadas las proposiciones no avaladas, 89 por el No y 33 por el Sí. El artículo sigue pendiente. Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado con proposición avalada.",
   "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18. Corresponde al art. 99 del texto definitivo aprobado por la Plenaria del Senado."
  },
  "n1": {
@@ -2541,7 +2561,12 @@
  },
  "n51": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
@@ -2549,18 +2574,24 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 38 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n52": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "57",
    "no": "26",
    "f": "2026-12-17"
   },
-  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 39 del texto definitivo aprobado por la Plenaria del Senado."
+  "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:23 p. m.: aprobado como viene en la ponencia, 57 a 26. Corresponde al art. 39 del texto definitivo aprobado por la Plenaria del Senado.",
+  "nota": "Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n54": {
   "props": [
@@ -2948,7 +2979,12 @@
  },
  "n53": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "57",
@@ -2956,7 +2992,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Bloque 4 tributario del Senado, 17-12-2026, 5:22 p. m.: aprobado con proposiciones, 57 a 26. Corresponde al art. 40 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado con proposición avalada."
  },
  "n56": {
   "props": [
@@ -3164,7 +3200,12 @@
  },
  "n58": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado",
    "si": "40",
@@ -3172,7 +3213,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Senado, 17-12-2026: aprobado como viene en la ponencia, 40 a 18. Corresponde al art. 45 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado como venía en la ponencia."
  },
  "n59": {
   "props": [],
@@ -3414,7 +3455,12 @@
  },
  "n76": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "40",
@@ -3422,11 +3468,16 @@
    "f": "2026-12-17"
   },
   "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18. Corresponde al art. 63 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado con proposición avalada."
  },
  "n77": {
   "props": [],
-  "cam": null,
+  "cam": {
+   "r": "Aprobado con modificaciones",
+   "si": "",
+   "no": "",
+   "f": "2026-12-18"
+  },
   "sen": {
    "r": "Aprobado con modificaciones",
    "si": "40",
@@ -3434,7 +3485,7 @@
    "f": "2026-12-17"
   },
   "notaS": "Senado, 17-12-2026: aprobado con proposición avalada, 40 a 18. Corresponde al art. 64 del texto definitivo aprobado por la Plenaria del Senado.",
-  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. El artículo sigue pendiente de votación."
+  "nota": "Cámara, 18-12-2026, 7:14 a 7:18 p. m.: negadas las proposiciones no avaladas sustitutivas y modificativas, 33 a 81. Cámara, 18-12-2026: aprobado con proposición avalada."
  },
  "n161": {
   "props": [],
