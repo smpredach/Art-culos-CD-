@@ -75,13 +75,21 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 .res h2{font-size:22px;margin:18px 0 8px}
 .rg{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
 .rg h3{margin:0;background:var(--pur);color:#fff;padding:8px 14px;font-size:17px}
-.rr{display:grid;grid-template-columns:115px 1fr 1fr 1fr;grid-template-areas:'a s d c';border-top:1px solid var(--line)}
+.rr{display:grid;grid-template-columns:115px 1fr 1fr 1fr;grid-template-areas:'a s d c' 'a k k k';border-top:1px solid var(--line)}
 .rr:first-of-type{border-top:0}
 .rr>div{padding:9px 12px;font-size:15px;line-height:1.35}
 .rr .ra{background:var(--pur2)}
 .rr .ra a{font-weight:800;text-decoration:none;display:block}
 .rr .ra small{display:block;color:var(--mut);font-size:12px}
 .rr .ra .tt{font-size:14px;margin-top:4px}
+.rr .rk{grid-area:k;background:var(--bg);border-top:1px dashed var(--line)}
+.cb{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cb .kb{font:800 14px "Times New Roman",Times,serif;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:7px 12px;min-height:40px;cursor:pointer}
+.cb .kb.si[aria-pressed=true]{background:var(--si);border-color:var(--si);color:#fff}
+.cb .kb.no[aria-pressed=true]{background:var(--no);border-color:var(--no);color:#fff}
+.cb select{font:15px "Times New Roman",Times,serif;padding:7px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:40px}
+.cb input{flex:1 1 200px;font:15px "Times New Roman",Times,serif;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:40px}
+.chip.ok{background:var(--si);color:#fff;border-color:var(--si);font-weight:700}.chip.nok{background:var(--no);color:#fff;border-color:var(--no);font-weight:700}
 .rr .ra{grid-area:a}.rr .rs{grid-area:s;background:var(--del)}.rr .rc{grid-area:c;background:var(--ins)}.rr .rd{grid-area:d;background:light-dark(#fff4cc,#3d3410);border-left:3px solid light-dark(#c9a400,#e6cf6a);border-right:3px solid light-dark(#c9a400,#e6cf6a)}
 .rr .lbl{display:block;font:800 11px "Times New Roman",Times,serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
 .star{display:inline-block;background:var(--pur);color:#fff;border-radius:999px;font-size:11px;padding:1px 7px;margin-left:4px;vertical-align:middle}
@@ -93,7 +101,7 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 .solos ul{margin:0;padding-left:18px}.solos li{margin:3px 0}
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:6px 0 4px}
 .kpi div{border:1px solid var(--line);border-radius:12px;padding:8px 12px}.kpi b{font-size:26px;display:block;line-height:1.1}
-@media(max-width:700px){.rr{grid-template-columns:1fr 1fr;grid-template-areas:'a a' 'd d' 's c'}.rr .rd{border:0;border-top:3px solid light-dark(#c9a400,#e6cf6a);border-bottom:3px solid light-dark(#c9a400,#e6cf6a)}.rhead{display:none}.solos{grid-template-columns:1fr}}
+@media(max-width:700px){.rr{grid-template-columns:1fr 1fr;grid-template-areas:'a a' 'd d' 's c' 'k k'}.rr .rd{border:0;border-top:3px solid light-dark(#c9a400,#e6cf6a);border-bottom:3px solid light-dark(#c9a400,#e6cf6a)}.rhead{display:none}.solos{grid-template-columns:1fr}}
 @media print{.tabs{display:none}#vres,#vlist{display:block!important}header .sb,header .tiles,.tools,.dec .seg,.dec textarea,.hint{display:none}.card{break-inside:avoid}.card:not([open]) .body{display:block}}
 </style>
 </head>
@@ -130,7 +138,20 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 const REPO='smpredach/Art-culos-CD-',API=`https://api.github.com/repos/${REPO}/contents/decisiones.json`;
 const ST={igual:['Iguales','Texto idéntico'],forma:['Solo forma','Mayúsculas, tildes o puntuación'],fondo:['Diferencias de fondo','Hay que escoger texto'],solo_c:['Solo Cámara','Artículos nuevos de Cámara'],solo_s:['Solo Senado','No están en Cámara'],elim:['Eliminados','En las dos plenarias']};
 const DEC=['Pendiente','Texto de Senado','Texto de Cámara','Texto nuevo','Se suprime'];
-let DATA=[],META={},DECS={},SHA=null,TOK='',EDIT=false,F=null;
+let DATA=[],META={},DECS={},SHA=null,TOK='',EDIT=false,F=null,LOC={};
+try{LOC=JSON.parse(localStorage.getItem('cd_conc')||'{}')}catch(e){LOC={}}
+const getD=id=>Object.assign({},DECS[id]||{},LOC[id]||{});
+const isOk=id=>getD(id).k==='si';
+function setD(id,val){
+  LOC[id]=Object.assign({},LOC[id]||{},val);try{localStorage.setItem('cd_conc',JSON.stringify(LOC))}catch(e){}
+  if(EDIT)saveDec(id,val);else $('#est').textContent='Marca guardada en este dispositivo. Para que la vea el equipo, use “Editar decisiones”.';
+  prog();retag(id);syncBoxes(id);
+}
+function concBox(id){
+  const d=getD(id);
+  return `<div class="cb" data-box="${id}"><button class="kb si" data-k="si" data-id="${id}" aria-pressed="${d.k==='si'}">${d.k==='si'?'☑':'☐'} Conciliado</button><button class="kb no" data-k="no" data-id="${id}" aria-pressed="${d.k==='no'}">${d.k==='no'?'☑':'☐'} No conciliado</button><select data-id="${id}" aria-label="Texto que se acoge">${DEC.map(o=>`<option${(d.d||'Pendiente')===o?' selected':''}>${o==='Pendiente'?'Texto acogido…':o}</option>`).join('')}</select><input data-id="${id}" type="text" placeholder="Nota" value="${esc(d.n||'')}"></div>`;
+}
+function syncBoxes(id){document.querySelectorAll(`[data-box="${id}"]`).forEach(b=>{b.outerHTML=concBox(id)})}
 try{TOK=localStorage.getItem('cd_tok')||''}catch(e){}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -161,7 +182,7 @@ function title(it){
   const c=it.c?`Cámara ${esc(it.c)}`:'Cámara: no está',s=it.s?`Senado ${esc(it.s)}`:'Senado: no está';
   return `<span class="nums">${it.c?'Art. '+esc(it.c):'Senado '+esc(it.s)}<small>${it.c?s:c}</small></span>`;
 }
-function decChip(it){const d=DECS[it.id];return d&&d.d&&d.d!=='Pendiente'?`<span class="chip dec">Decisión: ${esc(d.d)}</span>`:''}
+function decChip(it){const d=getD(it.id);let h=d.k==='si'?'<span class="chip ok">Conciliado</span>':d.k==='no'?'<span class="chip nok">No conciliado</span>':'';if(d.d&&d.d!=='Pendiente')h+=`<span class="chip dec">${esc(d.d)}</span>`;return h}
 function cifChips(it){if(!it.cif)return '';const s=it.cif.s.slice(0,4).join(', '),c=it.cif.c.slice(0,4).join(', ');return `<span class="chip cif" title="Cifras que cambian">Cifras: <del>${esc(s||'—')}</del> → <ins>${esc(c||'—')}</ins></span>`}
 function head(it){
   const hg=it.hg&&it.hg.length?`<span class="chip hg">Nuestro</span>`:'';
@@ -190,10 +211,7 @@ function body(it){
   if(it.st==='elim')return h+'<p>Eliminado en las dos plenarias. No requiere conciliación.</p>';
   const [S,C]=sides(it);
   h+=`<div class="cols"><div class="col s"><h3>Senado ${it.s?'· art. '+esc(it.s):''}</h3><div class="tx">${it.s?S:'<em>No está en el texto del Senado.</em>'}</div></div><div class="col c"><h3>Cámara ${it.c?'· art. '+esc(it.c):''}</h3><div class="tx">${it.c?C:'<em>No está en el texto de Cámara.</em>'}</div></div></div>`;
-  if(needs(it)){
-    const d=DECS[it.id]||{};const cur=d.d||'Pendiente';
-    h+=`<div class="dec"><div class="seg" role="group" aria-label="Decisión de conciliación">${DEC.map(o=>`<button data-id="${it.id}" data-d="${o}" aria-pressed="${o===cur}"${EDIT?'':' disabled'}>${o}</button>`).join('')}</div><textarea data-id="${it.id}" placeholder="Nota de conciliación" ${EDIT?'':'readonly'}>${esc(d.n||'')}</textarea>${EDIT?'':'<div class="hint">Para marcar decisiones, use “Editar decisiones”.</div>'}</div>`;
-  }
+  if(needs(it))h+=`<div class="dec">${concBox(it.id)}</div>`;
   return h;
 }
 function match(it,q){
@@ -203,7 +221,7 @@ function match(it,q){
 }
 function filt(){
   const q=$('#q').value.trim(),hg=$('#hgf').matches('[aria-pressed=true]'),pe=$('#pend').matches('[aria-pressed=true]');
-  return DATA.filter(it=>(!F||it.st===F)&&(!hg||(it.hg&&it.hg.length))&&(!pe||(needs(it)&&!(DECS[it.id]&&DECS[it.id].d&&DECS[it.id].d!=='Pendiente')))&&match(it,q));
+  return DATA.filter(it=>(!F||it.st===F)&&(!hg||(it.hg&&it.hg.length))&&(!pe||(needs(it)&&!isOk(it.id)))&&match(it,q));
 }
 function render(){
   const L=filt();
@@ -216,25 +234,25 @@ function tiles(){
   $('#tiles').innerHTML=Object.keys(ST).map(k=>`<button class="tile" data-st="${k}" aria-pressed="${F===k}"><b>${c[k]||0}</b><span>${ST[k][0]} · ${ST[k][1]}</span></button>`).join('');
 }
 function prog(){
-  const N=DATA.filter(needs),d=N.filter(it=>DECS[it.id]&&DECS[it.id].d&&DECS[it.id].d!=='Pendiente').length;
-  $('#prog').innerHTML=`Decididos ${d} de ${N.length} artículos que requieren conciliación.<div class="bar"><i style="width:${N.length?Math.round(100*d/N.length):0}%"></i></div>`;
+  const N=DATA.filter(needs),d=N.filter(it=>isOk(it.id)).length;
+  $('#prog').innerHTML=`Conciliados ${d} de ${N.length} artículos que requieren conciliación.<div class="bar"><i style="width:${N.length?Math.round(100*d/N.length):0}%"></i></div>`;
 }
 document.addEventListener('click',e=>{
   const t=e.target;
   if(t.closest('.tile')){const k=t.closest('.tile').dataset.st;F=F===k?null:k;tiles();render();tab(2);return}
   if(t.classList.contains('gap')){t.outerHTML=esc(t.dataset.full);return}
-  if(t.matches('.seg button[data-id]')&&EDIT){const id=t.dataset.id;t.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));saveDec(id,{d:t.dataset.d});return}
+  const kb=t.closest('.kb');if(kb){const id=kb.dataset.id,cur=getD(id).k;setD(id,{k:cur===kb.dataset.k?'':kb.dataset.k});return}
 });
 document.addEventListener('keydown',e=>{if(e.target.classList&&e.target.classList.contains('gap')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.target.click()}});
-document.addEventListener('change',e=>{if(e.target.matches('textarea[data-id]')&&EDIT)saveDec(e.target.dataset.id,{n:e.target.value})});
+document.addEventListener('change',e=>{const t=e.target;if(t.matches('.cb select')){const v=DEC[t.selectedIndex];setD(t.dataset.id,{d:v})}else if(t.matches('.cb input')){setD(t.dataset.id,{n:t.value})}});
 ['#hgf','#cmb','#pend'].forEach(s=>$(s).addEventListener('click',e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');render()}));
 $('#q').addEventListener('input',render);
 $('#abrir').onclick=()=>document.querySelectorAll('#list details').forEach(d=>d.open=true);
 $('#cerrar').onclick=()=>document.querySelectorAll('#list details').forEach(d=>d.open=false);
 $('#imp').onclick=()=>{document.querySelectorAll('#list details').forEach(d=>d.open=true);setTimeout(()=>print(),300)};
 $('#csv').onclick=()=>{
-  const rows=[['Art. Cámara','Art. Senado','Estado','Tema','Nuestro','Cifras Senado','Cifras Cámara','Decisión','Nota']];
-  DATA.forEach(it=>{const d=DECS[it.id]||{};rows.push([it.c||'',it.s||'',ST[it.st][0],it.tema||'',it.hg&&it.hg.length?'Sí':'',it.cif?it.cif.s.join(' '):'',it.cif?it.cif.c.join(' '):'',d.d||'',d.n||''])});
+  const rows=[['Art. Cámara','Art. Senado','Estado','Tema','Nuestro','Cifras Senado','Cifras Cámara','Texto acogido','Nota','Conciliado']];
+  DATA.forEach(it=>{const d=getD(it.id);rows.push([it.c||'',it.s||'',ST[it.st][0],it.tema||'',it.hg&&it.hg.length?'Sí':'',it.cif?it.cif.s.join(' '):'',it.cif?it.cif.c.join(' '):'',d.d||'',d.n||'',d.k==='si'?'Sí':d.k==='no'?'No':''])});
   const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='Conciliacion PL 477.csv';a.click();
 };
@@ -248,7 +266,7 @@ async function startEdit(){
   const r=await fetch('https://api.github.com/repos/'+REPO,{headers:hdr()});
   let ok=false;try{const j=await r.json();ok=!!(j.permissions&&j.permissions.push)}catch(e){}
   if(!ok){$('#est').textContent='La clave no tiene permiso de escritura en el repositorio';return}
-  EDIT=true;$('#edit').textContent='Terminar edición';$('#est').textContent='Modo edición activo';await loadDec();render();prog();
+  EDIT=true;$('#edit').textContent='Terminar edición';$('#est').textContent='Modo edición activo';await loadDec();render();prog();resumen();
 }
 
 function resumen(){
@@ -260,11 +278,14 @@ function resumen(){
   for(const g of R){
     h+=`<div class="rg"><h3>${esc(g.g)}</h3>`;
     for(const [cn,sn,t,s,cm,ours,df] of g.r){
-      h+=`<div class="rr"><div class="ra"><a href="#${id(cn,sn)}" data-go="${id(cn,sn)}">Cámara ${esc(cn)}</a><small>Senado ${esc(sn)}</small><div class="tt">${esc(t)}${ours?'<span class="star">Nuestro</span>':''}</div></div><div class="rs"><span class="lbl">Senado</span>${esc(s)}</div><div class="rd"><span class="lbl">Diferencia</span>${esc(df||'')}</div><div class="rc"><span class="lbl">Cámara</span>${esc(cm)}</div></div>`;
+      h+=`<div class="rr"><div class="ra"><a href="#${id(cn,sn)}" data-go="${id(cn,sn)}">Cámara ${esc(cn)}</a><small>Senado ${esc(sn)}</small><div class="tt">${esc(t)}${ours?'<span class="star">Nuestro</span>':''}</div></div><div class="rs"><span class="lbl">Senado</span>${esc(s)}</div><div class="rd"><span class="lbl">Diferencia</span>${esc(df||'')}</div><div class="rc"><span class="lbl">Cámara</span>${esc(cm)}</div><div class="rk"><span class="lbl">Conciliación</span>${concBox(id(cn,sn))}</div></div>`;
     }
     h+='</div>';
   }
-  h+=`<h2>Artículos que solo tiene una cámara</h2><div class="solos"><div><h3>Solo en Senado</h3><ul>${SO.s.map(([n,t])=>`<li><b>${esc(n)}</b>: ${esc(t)}</li>`).join('')}</ul></div><div><h3>Solo en Cámara</h3><ul>${SO.c.map(([n,t])=>`<li><b>${esc(n)}</b>: ${esc(t)}</li>`).join('')}</ul></div></div>`;
+  const has=i=>DATA.some(x=>x.id===i);
+  const idS=n=>'s'+n, idC=n=>'cN'+n.split(' ')[0]+(n.includes('bis')?'b':'');
+  const li=(n,t,i)=>`<li><b>${esc(n)}</b>: ${esc(t)}${has(i)?`<div style="margin:4px 0 8px">${concBox(i)}</div>`:''}</li>`;
+  h+=`<h2>Artículos que solo tiene una cámara</h2><div class="solos"><div><h3>Solo en Senado</h3><ul>${SO.s.map(([n,t])=>li(n,t,idS(n))).join('')}</ul></div><div><h3>Solo en Cámara</h3><ul>${SO.c.map(([n,t])=>li(n,t,idC(n))).join('')}</ul></div></div>`;
   h+=`<h2>Lo nuestro que ya está igual</h2><div class="solos"><div><h3>Panela</h3>Senado art. 163 y Cámara art. 177 con el mismo texto de la proposición de la jefe: $55 por grado, 5 % ad valorem, ajuste 2028, reglamentación de MinSalud e INVIMA y recaudo para la ADRES.</div><div><h3>Catastro</h3>Régimen de transición de avalúos: Senado art. 149 y Cámara art. 163, idénticos.</div></div>`;
   $('#vres').innerHTML=h;
 }
