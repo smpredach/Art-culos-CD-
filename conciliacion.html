@@ -75,17 +75,17 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 .res h2{font-size:22px;margin:18px 0 8px}
 .rg{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
 .rg h3{margin:0;background:var(--pur);color:#fff;padding:8px 14px;font-size:17px}
-.rr{display:grid;grid-template-columns:120px 1fr 1fr;border-top:1px solid var(--line)}
+.rr{display:grid;grid-template-columns:120px 1fr .85fr 1fr;grid-template-areas:'a s d c';border-top:1px solid var(--line)}
 .rr:first-of-type{border-top:0}
 .rr>div{padding:9px 12px;font-size:15px;line-height:1.35}
 .rr .ra{background:var(--pur2)}
 .rr .ra a{font-weight:800;text-decoration:none;display:block}
 .rr .ra small{display:block;color:var(--mut);font-size:12px}
 .rr .ra .tt{font-size:14px;margin-top:4px}
-.rr .rs{background:var(--del)}.rr .rc{background:var(--ins)}
+.rr .ra{grid-area:a}.rr .rs{grid-area:s;background:var(--del)}.rr .rc{grid-area:c;background:var(--ins)}.rr .rd{grid-area:d;background:light-dark(#fff4cc,#3d3410);border-left:3px solid light-dark(#c9a400,#e6cf6a);border-right:3px solid light-dark(#c9a400,#e6cf6a);font-weight:700}
 .rr .lbl{display:block;font:800 11px "Times New Roman",Times,serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
 .star{display:inline-block;background:var(--pur);color:#fff;border-radius:999px;font-size:11px;padding:1px 7px;margin-left:4px;vertical-align:middle}
-.rhead{display:grid;grid-template-columns:120px 1fr 1fr;font:800 13px "Times New Roman",Times,serif;color:var(--mut);padding:0 0 4px}
+.rhead{display:grid;grid-template-columns:120px 1fr .85fr 1fr;font:800 13px "Times New Roman",Times,serif;color:var(--mut);padding:0 0 4px}
 .rhead span{padding:0 12px}
 .solos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .solos>div{border:1px solid var(--line);border-radius:14px;padding:10px 14px}
@@ -93,7 +93,7 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 .solos ul{margin:0;padding-left:18px}.solos li{margin:3px 0}
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:6px 0 4px}
 .kpi div{border:1px solid var(--line);border-radius:12px;padding:8px 12px}.kpi b{font-size:26px;display:block;line-height:1.1}
-@media(max-width:700px){.rr,.rhead{grid-template-columns:1fr 1fr}.rr .ra{grid-column:1/3}.rhead span:first-child{display:none}.solos{grid-template-columns:1fr}}
+@media(max-width:700px){.rr{grid-template-columns:1fr 1fr;grid-template-areas:'a a' 'd d' 's c'}.rr .rd{border:0;border-top:3px solid light-dark(#c9a400,#e6cf6a);border-bottom:3px solid light-dark(#c9a400,#e6cf6a)}.rhead{display:none}.solos{grid-template-columns:1fr}}
 @media print{.tabs{display:none}#vres,#vlist{display:block!important}header .sb,header .tiles,.tools,.dec .seg,.dec textarea,.hint{display:none}.card{break-inside:avoid}.card:not([open]) .body{display:block}}
 </style>
 </head>
@@ -256,11 +256,11 @@ function resumen(){
   const id=(cn,sn)=>{const it=DATA.find(x=>String(x.c)===cn||(cn==='sin número'&&x.s===sn));return it?it.id:''};
   let h=`<div class="kpi"><div><b>${c.igual+c.forma}</b>iguales o solo de forma</div><div><b>${c.fondo}</b>con diferencias de fondo</div><div><b>${c.solo_s}</b>solo en Senado</div><div><b>${c.solo_c}</b>solo en Cámara</div></div>`;
   h+=`<p class="hint">Para que los dos textos queden iguales, en cada fila hay que escoger la versión del Senado o la de Cámara, o redactar una nueva. Toque el número para ver el texto completo.</p>`;
-  h+=`<div class="rhead"><span>Artículo</span><span>Senado dice</span><span>Cámara dice</span></div>`;
+  h+=`<div class="rhead"><span>Artículo</span><span>Senado dice</span><span>Diferencia</span><span>Cámara dice</span></div>`;
   for(const g of R){
     h+=`<div class="rg"><h3>${esc(g.g)}</h3>`;
-    for(const [cn,sn,t,s,cm,ours] of g.r){
-      h+=`<div class="rr"><div class="ra"><a href="#${id(cn,sn)}" data-go="${id(cn,sn)}">Cámara ${esc(cn)}</a><small>Senado ${esc(sn)}</small><div class="tt">${esc(t)}${ours?'<span class="star">Nuestro</span>':''}</div></div><div class="rs"><span class="lbl">Senado</span>${esc(s)}</div><div class="rc"><span class="lbl">Cámara</span>${esc(cm)}</div></div>`;
+    for(const [cn,sn,t,s,cm,ours,df] of g.r){
+      h+=`<div class="rr"><div class="ra"><a href="#${id(cn,sn)}" data-go="${id(cn,sn)}">Cámara ${esc(cn)}</a><small>Senado ${esc(sn)}</small><div class="tt">${esc(t)}${ours?'<span class="star">Nuestro</span>':''}</div></div><div class="rs"><span class="lbl">Senado</span>${esc(s)}</div><div class="rd"><span class="lbl">Diferencia</span>${esc(df||'')}</div><div class="rc"><span class="lbl">Cámara</span>${esc(cm)}</div></div>`;
     }
     h+='</div>';
   }
