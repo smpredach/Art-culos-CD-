@@ -101,6 +101,28 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 .solos ul{margin:0;padding-left:18px}.solos li{margin:3px 0}
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:6px 0 4px}
 .kpi div{border:1px solid var(--line);border-radius:12px;padding:8px 12px}.kpi b{font-size:26px;display:block;line-height:1.1}
+.kc{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:6px 0 12px}
+.kc div{border:1px solid var(--line);border-radius:12px;padding:8px 12px}.kc b{font-size:26px;display:block;line-height:1.1}
+.al{border-radius:12px;padding:10px 14px;margin:8px 0;border:1.5px solid var(--line);background:var(--card)}
+.al.rev{border-color:var(--no);background:light-dark(#fff1f0,#2a1515)}
+.al b a{text-decoration:none}
+.al .lb{display:inline-block;font:800 12px "Times New Roman",Times,serif;border-radius:999px;padding:2px 9px;margin-right:6px;color:#fff;background:var(--mut)}
+.al.rev .lb{background:var(--no)}
+.kt{width:100%;border-collapse:collapse;font-size:15px}
+.kt th{position:sticky;top:0;background:var(--pur);color:#fff;text-align:left;padding:7px 9px;font-size:13px}
+.kt td{border-top:1px solid var(--line);padding:7px 9px;vertical-align:top}
+.kt tr.hl td{background:light-dark(#fff1f0,#2a1515)}
+.kt td.n{font-weight:800;white-space:nowrap}
+.kt a{text-decoration:none}
+.src{font:700 12px "Times New Roman",Times,serif;border-radius:999px;padding:3px 9px;white-space:nowrap;border:1.5px solid currentColor;display:inline-block}
+.src.S{color:light-dark(#8a1c14,#ff9e94)}.src.C{color:var(--si)}.src.e{color:var(--mut)}.src.X{color:var(--no)}.src.a{color:light-dark(#6b5a00,#e6cf6a)}
+.fd{margin:4px 0 0;padding-left:16px;font-size:14px}.fd li{margin:3px 0}
+.kbox{margin:10px 0;padding:10px 12px;border-radius:10px;border:1.5px solid var(--pur);background:var(--pur2)}
+.kf{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.kf button{font:700 14px "Times New Roman",Times,serif;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 12px;min-height:42px;cursor:pointer}
+.kf button[aria-pressed=true]{background:var(--pur);color:#fff;border-color:var(--pur)}
+.ktw{overflow-x:auto}
+@media(max-width:700px){.kt thead{display:none}.kt tr{display:block;border-top:1px solid var(--line);padding:6px 0}.kt td{display:block;border:0;padding:3px 6px}}
 @media(max-width:700px){.rr{grid-template-columns:1fr 1fr;grid-template-areas:'a a' 'd d' 's c' 'k k'}.rr .rd{border:0;border-top:3px solid light-dark(#c9a400,#e6cf6a);border-bottom:3px solid light-dark(#c9a400,#e6cf6a)}.rhead{display:none}.solos{grid-template-columns:1fr}}
 @media print{.tabs{display:none}#vres,#vlist{display:block!important}header .sb,header .tiles,.tools,.dec .seg,.dec textarea,.hint{display:none}.card{break-inside:avoid}.card:not([open]) .body{display:block}}
 </style>
@@ -120,8 +142,9 @@ dialog input{width:100%;font:16px "Times New Roman",Times,serif;padding:10px;bor
 <div class="prog" id="prog"></div>
 </div></header>
 <main class="band"><div class="wrap">
-<div class="tabs" role="tablist"><button role="tab" id="t1" aria-selected="true">Qué hay que conciliar</button><button role="tab" id="t2" aria-selected="false">Artículo por artículo</button></div>
-<section id="vres" class="res"></section>
+<div class="tabs" role="tablist"><button role="tab" id="t3" aria-selected="true">Texto conciliado</button><button role="tab" id="t1" aria-selected="false">Qué había que conciliar</button><button role="tab" id="t2" aria-selected="false">Artículo por artículo</button></div>
+<section id="vk" class="res"></section>
+<section id="vres" class="res" hidden></section>
 <section id="vlist" hidden>
 <div class="ley"><span><del>Texto así en Senado</del> · <ins>Texto así en Cámara</ins></span><span>Columna izquierda: Senado. Columna derecha: Cámara.</span></div>
 <div class="tools"><button id="abrir">Abrir todos</button><button id="cerrar">Cerrar todos</button><button id="csv">Descargar cuadro</button><button id="imp">Imprimir</button><button id="edit">Editar decisiones</button><span class="hint" id="est"></span></div>
@@ -187,7 +210,7 @@ function cifChips(it){if(!it.cif)return '';const s=it.cif.s.slice(0,4).join(', '
 function head(it){
   const hg=it.hg&&it.hg.length?`<span class="chip hg">Nuestro</span>`:'';
   const sim=it.sim?`<span class="chip">${it.sim} % igual</span>`:'';
-  return `${title(it)}<span class="tema">${esc(it.tema||'')}</span><span class="pill p-${it.st}">${ST[it.st][0]}</span><span class="meta">${hg}${decChip(it)}${sim}</span>`;
+  return `${title(it)}<span class="tema">${esc(it.tema||'')}</span><span class="pill p-${it.st}">${ST[it.st][0]}</span><span class="meta">${hg}${kChip(it)}${decChip(it)}${sim}</span>`;
 }
 function seg(t,cls){
   if(!$('#cmb').matches('[aria-pressed=true]')||t.length<420)return esc(t);
@@ -211,6 +234,7 @@ function body(it){
   if(it.st==='elim')return h+'<p>Eliminado en las dos plenarias. No requiere conciliación.</p>';
   const [S,C]=sides(it);
   h+=`<div class="cols"><div class="col s"><h3>Senado ${it.s?'· art. '+esc(it.s):''}</h3><div class="tx">${it.s?S:'<em>No está en el texto del Senado.</em>'}</div></div><div class="col c"><h3>Cámara ${it.c?'· art. '+esc(it.c):''}</h3><div class="tx">${it.c?C:'<em>No está en el texto de Cámara.</em>'}</div></div></div>`;
+  if(it.k)h+=kBlock(it);
   if(needs(it))h+=`<div class="dec">${concBox(it.id)}</div>`;
   return h;
 }
@@ -251,8 +275,8 @@ $('#abrir').onclick=()=>document.querySelectorAll('#list details').forEach(d=>d.
 $('#cerrar').onclick=()=>document.querySelectorAll('#list details').forEach(d=>d.open=false);
 $('#imp').onclick=()=>{document.querySelectorAll('#list details').forEach(d=>d.open=true);setTimeout(()=>print(),300)};
 $('#csv').onclick=()=>{
-  const rows=[['Art. Cámara','Art. Senado','Estado','Tema','Nuestro','Cifras Senado','Cifras Cámara','Texto acogido','Nota','Conciliado']];
-  DATA.forEach(it=>{const d=getD(it.id);rows.push([it.c||'',it.s||'',ST[it.st][0],it.tema||'',it.hg&&it.hg.length?'Sí':'',it.cif?it.cif.s.join(' '):'',it.cif?it.cif.c.join(' '):'',d.d||'',d.n||'',d.k==='si'?'Sí':d.k==='no'?'No':''])});
+  const rows=[['Art. texto conciliado','Art. Cámara','Art. Senado','Estado','Tema','Nuestro','Qué quedó en el texto conciliado','Cuadro del informe','Cambios frente al texto acogido','Cifras Senado','Cifras Cámara','Texto acogido','Nota','Conciliado']];
+  DATA.forEach(it=>{const d=getD(it.id),k=it.k||{};rows.push([k.fn||'',it.c||'',it.s||'',ST[it.st][0],it.tema||'',it.hg&&it.hg.length?'Sí':'',SRC[k.src]?SRC[k.src][0]:'',k.inf||'',(k.fd||[]).map(f=>(f[0]?'Sale: '+f[0]+'. ':'')+(f[1]?'Entra: '+f[1]+'.':'')).join(' | '),it.cif?it.cif.s.join(' '):'',it.cif?it.cif.c.join(' '):'',d.d||'',d.n||'',d.k==='si'?'Sí':d.k==='no'?'No':''])});
   const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(';')).join('\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='Conciliacion PL 477.csv';a.click();
 };
@@ -289,15 +313,48 @@ function resumen(){
   h+=`<h2>Lo nuestro que ya está igual</h2><div class="solos"><div><h3>Panela</h3>Senado art. 163 y Cámara art. 177 con el mismo texto de la proposición de la jefe: $55 por grado, 5 % ad valorem, ajuste 2028, reglamentación de MinSalud e INVIMA y recaudo para la ADRES.</div><div><h3>Catastro</h3>Régimen de transición de avalúos: Senado art. 149 y Cámara art. 163, idénticos.</div></div>`;
   $('#vres').innerHTML=h;
 }
-function tab(n){$('#t1').setAttribute('aria-selected',n===1);$('#t2').setAttribute('aria-selected',n===2);$('#vres').hidden=n!==1;$('#vlist').hidden=n!==2}
-$('#t1').onclick=()=>tab(1);$('#t2').onclick=()=>tab(2);
+
+const SRC={'=':['Igual en las dos','e'],'S':['Texto del Senado','S'],'C':['Texto de Cámara','C'],'S*':['Senado con ajustes','a'],'C*':['Cámara con ajustes','a'],'X':['Se suprime','X']};
+let KF='todos';
+function alOf(id){return ((META.k||{}).al||[]).filter(a=>a[2]===id)}
+function kChip(it){const k=it.k;if(!k)return '';const s=SRC[k.src];return `<span class="src ${s[1]}">${k.fn?'Conciliado art. '+esc(k.fn)+' · ':''}${s[0]}</span>`+(alOf(it.id).some(a=>a[0]==='rev')?'<span class="chip nok">Revisar</span>':'')}
+function fdList(k){if(!k.fd||!k.fd.length)return '';return '<ul class="fd">'+k.fd.map(f=>`<li>…${esc(f[2])} ${f[0]?`<del>${esc(f[0])}</del>`:''}${f[1]?` <ins>${esc(f[1])}</ins>`:''} ${esc(f[3])}…</li>`).join('')+'</ul>'}
+function kBlock(it){const k=it.k,s=SRC[k.src];let h=`<div class="kbox"><b>Texto conciliado:</b> ${k.fn?'artículo '+esc(k.fn)+'. ':''}${s[0]}.`;
+ if(k.inf)h+=`<div class="hint">Cuadro del informe${k.pag?', página '+k.pag:''}: “${esc(k.inf)}”</div>`;
+ if(k.fd&&k.fd.length)h+=`<div style="margin-top:6px">Cambios frente al texto ${k.src[0]==='S'?'del Senado':'de Cámara'}, <del>sale</del> <ins>entra</ins>:</div>`+fdList(k);
+ for(const a of alOf(it.id))h+=`<div class="al ${a[0]}"><span class="lb">${a[0]==='rev'?'Revisar':'Nota'}</span>${esc(a[3])}</div>`;
+ return h+'</div>'}
+function kView(){
+ const K=META.k;if(!K)return;const c=K.cnt;
+ let h=`<p class="hint">${esc(K.doc.replace(/\.$/,''))}. Cada artículo del texto conciliado se cotejó palabra por palabra con los textos aprobados por las dos plenarias, para saber cuál quedó y qué se le cambió. <a href="${esc(K.pdf)}" target="_blank" rel="noopener">Abrir el informe en PDF</a>.</p>`;
+ h+=`<div class="kc"><div><b>${K.arts}</b>artículos en el texto conciliado</div><div><b>${c['=']||0}</b>iguales en las dos plenarias</div><div><b>${c.S||0}</b>texto del Senado</div><div><b>${c.C||0}</b>texto de Cámara</div><div><b>${(c['S*']||0)+(c['C*']||0)}</b>con ajustes de redacción</div><div><b>${c.X||0}</b>suprimidos</div></div>`;
+ const R=K.al.filter(a=>a[0]==='rev'),N=K.al.filter(a=>a[0]!=='rev');
+ const al=a=>{const it=DATA.find(x=>x.id===a[2]);return `<div class="al ${a[0]}"><span class="lb">${a[0]==='rev'?'Revisar':'Nota'}</span><b><a href="#${a[2]}" data-go="${a[2]}">Artículo ${esc(a[1])} del texto conciliado</a></b>${it?` · Cámara ${esc(it.c||'no está')}, Senado ${esc(it.s||'no está')}`:''}<div>${esc(a[3])}</div></div>`};
+ h+=`<h2>Puntos que hay que revisar antes de votar</h2>${R.map(al).join('')}<h2>Otras diferencias frente al cuadro</h2>${N.map(al).join('')}`;
+ h+=`<h2>Artículo por artículo del texto conciliado</h2><div class="kf" id="kf">${[['todos','Todos'],['dif','Solo los que cambiaron'],['aj','Solo con ajustes'],['rev','Solo con alerta'],['X','Suprimidos']].map(([k,l])=>`<button data-kf="${k}" aria-pressed="${KF===k}">${l}</button>`).join('')}</div><div class="ktw"><table class="kt"><thead><tr><th>Art. conciliado</th><th>Cámara</th><th>Senado</th><th>Tema</th><th>Qué quedó</th><th>Cuadro del informe y cambios</th></tr></thead><tbody id="ktb"></tbody></table></div>`;
+ $('#vk').innerHTML=h;kRows();
+}
+function kRows(){
+ let L=DATA.filter(it=>it.k);
+ L.sort((a,b)=>(a.k.fn?+a.k.fn:999)-(b.k.fn?+b.k.fn:999));
+ const rev=it=>alOf(it.id).length>0;
+ if(KF==='dif')L=L.filter(it=>it.k.src!=='='&&it.k.src!=='X');
+ if(KF==='aj')L=L.filter(it=>it.k.src.endsWith('*'));
+ if(KF==='rev')L=L.filter(rev);
+ if(KF==='X')L=L.filter(it=>it.k.src==='X');
+ $('#ktb').innerHTML=L.map(it=>{const k=it.k,s=SRC[k.src],r=alOf(it.id).some(a=>a[0]==='rev');
+  return `<tr class="${r?'hl':''}"><td class="n"><a href="#${it.id}" data-go="${it.id}">${k.fn?esc(k.fn):'—'}</a></td><td>${esc(it.c||'no está')}</td><td>${esc(it.s||'no está')}</td><td>${esc(it.tema||'')}</td><td><span class="src ${s[1]}">${s[0]}</span>${r?' <span class="chip nok">Revisar</span>':''}</td><td>${k.inf?'“'+esc(k.inf)+'”':''}${fdList(k)}</td></tr>`}).join('')||'<tr><td colspan="6">No hay artículos con ese filtro.</td></tr>';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-kf]');if(!b)return;KF=b.dataset.kf;document.querySelectorAll('#kf button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.kf===KF));kRows()});
+function tab(n){$('#t1').setAttribute('aria-selected',n===1);$('#t2').setAttribute('aria-selected',n===2);$('#t3').setAttribute('aria-selected',n===3);$('#vres').hidden=n!==1;$('#vlist').hidden=n!==2;$('#vk').hidden=n!==3}
+$('#t1').onclick=()=>tab(1);$('#t2').onclick=()=>tab(2);$('#t3').onclick=()=>tab(3);
 document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const id=a.dataset.go;if(!id)return;F=null;$('#q').value='';tiles();render();tab(2);const d=document.getElementById(id);if(d){d.open=true;d.scrollIntoView({block:'start'})}});
 (async()=>{
   try{
     const r=await fetch('conciliacion.json?v='+Date.now(),{cache:'no-store'});const j=await r.json();DATA=j.items;META=j.meta;
-    $('#sub').textContent='PL 477 de 2026 Cámara, 328 de 2026 Senado. Compara el texto definitivo de la Plenaria de Cámara del 19 de diciembre con el texto definitivo de la Plenaria del Senado corregido por la fe de erratas, Gaceta 2036. Los dos textos deben quedar iguales.';
-    await loadDec();tiles();render();prog();resumen();
-    const h=decodeURIComponent(location.hash.slice(1));if(h){const d=document.getElementById(h);if(d){tab(2);d.open=true;d.scrollIntoView()}}
+    $('#sub').textContent='PL 477 de 2026 Cámara, 328 de 2026 Senado. Informe de conciliación y texto conciliado radicados el 20 de diciembre de 2026, contrastados contra el texto definitivo de la Plenaria de Cámara del 19 de diciembre y el del Senado corregido por la fe de erratas, Gaceta 2036.';
+    await loadDec();tiles();render();prog();resumen();kView();
+    const h=decodeURIComponent(location.hash.slice(1));if(h){const d=document.getElementById(h);if(d&&d.tagName==='DETAILS'){tab(2);d.open=true;d.scrollIntoView()}}
   }catch(e){$('#sub').textContent='No se pudo cargar el comparativo: '+e.message}
 })();
 </script>
