@@ -1,0 +1,494 @@
+{
+ "c2": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 2 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c7": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 7 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c9": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 9 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c10": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 10 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c11": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 11 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c16": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 16 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c17": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 17 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c21": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 18 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c26": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 21 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c28": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 22 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c31": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 25 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c33": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 26 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c40": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 30 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c44": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 31 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c47": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 34 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c48": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 35 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c49": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 36 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c50": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 37 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c53": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 40 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c54": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 41 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c55": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 43 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c56": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 44 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c60": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 48 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c61": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 49 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c64": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 53 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c67": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 56 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cX67": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 57 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cX68": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 58 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c68": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 59 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c70": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 61 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c72": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 63 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c73": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 64 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c75": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 66 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c76": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 67 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c77": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 68 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c79": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 70 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c83": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 74 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c84": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 75 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c87": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 78 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c91": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 82 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c96": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 88 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c98": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 90 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "c102": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 94 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c112": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 104 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c119": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 111 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c145": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 137 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c146": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 138 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c147": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 139 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c150": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 142 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c153": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 145 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c157": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 149 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c158": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 150 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN161": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 153 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN162": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 42 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN164": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 155 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN165": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 52 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN166": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 156 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN168": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 157 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN169": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN170": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 159 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN171": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 84 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN172": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 160 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN173": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 161 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN174": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN175": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN176": {
+  "k": "si",
+  "d": "Texto de Cámara",
+  "n": "Queda como art. 163 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN177": {
+  "k": "si",
+  "d": "",
+  "n": "Queda como art. 164 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN178": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN178b": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN179": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN180": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN181": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN182": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "cN183": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "c184": {
+  "k": "si",
+  "d": "Texto nuevo",
+  "n": "Queda como art. 166 del texto conciliado. Se acogió con ajustes de redacción.",
+  "f": "2026-12-21 13:30"
+ },
+ "s155": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 158 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "s157": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "s158": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "s159": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "s160": {
+  "k": "si",
+  "d": "Texto de Senado",
+  "n": "Queda como art. 162 del texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "s161": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ },
+ "s162": {
+  "k": "si",
+  "d": "Se suprime",
+  "n": "No quedó en el texto conciliado.",
+  "f": "2026-12-21 13:30"
+ }
+}
